@@ -1,0 +1,237 @@
+<!DOCTYPE html><html lang="hi"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Learn From Home — पेमेंट चेकआउट</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#003B1B',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#14532D',
+        'light-on-primary-container': '#87C695',
+        'light-secondary': '#904D00',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFEDD5',
+        'light-on-secondary-container': '#663500',
+        'light-tertiary': '#591D28',
+        'light-on-tertiary': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-success': '#14532D',
+        'light-on-success': '#FFFFFF',
+        'light-success-container': '#DCFCE7',
+        'light-on-success-container': '#00391A',
+        'light-background': '#F6FAF7',
+        'light-on-background': '#181D1B',
+        'light-surface': '#F6FAF7',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F0F5F2',
+        'light-surface-container': '#EBEFEC',
+        'light-surface-container-high': '#E5E9E6',
+        'light-on-surface': '#181D1B',
+        'light-on-surface-variant': '#404941',
+        'light-outline': '#717970',
+        'light-outline-variant': '#C0C9BE',
+        'dark-primary': '#96D5A3',
+        'dark-on-primary': '#00391A',
+        'dark-primary-container': '#14532D',
+        'dark-on-primary-container': '#87C695',
+        'dark-secondary': '#FFB77D',
+        'dark-on-secondary': '#4D2600',
+        'dark-secondary-container': '#D97707',
+        'dark-on-secondary-container': '#3C1C00',
+        'dark-tertiary': '#FFB2BB',
+        'dark-on-tertiary': '#571C27',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-success': '#96D5A3',
+        'dark-on-success': '#00391A',
+        'dark-success-container': '#14532D',
+        'dark-on-success-container': '#DCFCE7',
+        'dark-background': '#101413',
+        'dark-on-background': '#DFE3E1',
+        'dark-surface': '#101413',
+        'dark-surface-container-lowest': '#0A0F0E',
+        'dark-surface-container-low': '#181D1B',
+        'dark-surface-container': '#1C211F',
+        'dark-surface-container-high': '#262B29',
+        'dark-on-surface': '#DFE3E1',
+        'dark-on-surface-variant': '#C0C9BE',
+        'dark-outline': '#8A9389',
+        'dark-outline-variant': '#404941',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Manrope"', 'sans-serif'],
+        'headline': ['"Manrope"', 'sans-serif'],
+        'title': ['"Manrope"', 'sans-serif'],
+        'body': ['"Noto Sans Devanagari"', 'sans-serif'],
+        'label': ['"Manrope"', 'sans-serif'],
+        'mono': ['"Reddit Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Reddit+Mono:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[884px] max-w-md mx-auto flex flex-col bg-light-surface pb-16" data-stitch-vh="min-h-[884px]===min-h-screen">
+    <!-- Contextual Checkout Header -->
+    <header class="sticky top-0 z-20 bg-light-surface border-b border-light-outline-variant px-page-margin py-gutter-md flex items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-sm">
+        <a href="../student-home/StudentHome.html" aria-label="Back" class="w-9 h-9 rounded-full bg-light-surface-container-lowest border border-light-outline-variant flex items-center justify-center text-light-on-surface hover:bg-light-surface-container-low">
+          <span class="material-symbols-outlined text-title-md">arrow_back</span>
+        </a>
+        <div>
+          <h1 class="font-headline text-title-md text-light-on-surface leading-tight" data-design-text-token="title-md" data-hi="सुरक्षित पेमेंट" data-en="Secure Checkout">सुरक्षित पेमेंट</h1>
+          <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm" data-hi="पेड कंटेंट अनलॉक करें" data-en="Unlock Paid Content">पेड कंटेंट अनलॉक करें</span>
+        </div>
+      </div>
+
+      <button id="langToggle" type="button" class="inline-flex items-center gap-1 px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant font-label text-label-sm text-light-primary">
+        <span class="material-symbols-outlined text-body-md" aria-hidden="true">translate</span>
+        <span data-design-text-token="label-sm">HI / EN</span>
+      </button>
+    </header>
+
+    <main class="flex-1 px-page-margin pt-gutter-lg flex flex-col gap-gutter-xl">
+      <!-- Order Summary -->
+      <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+        <div class="flex items-start justify-between gap-gutter-sm">
+          <div>
+            <span class="font-label text-label-sm text-light-secondary" data-design-text-token="label-sm" data-hi="पेड बैच" data-en="PAID BATCH">पेड बैच</span>
+            <h2 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md" data-hi="गणित मास्टर बैच (त्रिकोणमिति)" data-en="Maths Master Batch (Trigonometry)">गणित मास्टर बैच (त्रिकोणमिति)</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm" data-hi="32 वीडियो + MCQ टेस्ट + AI हल जाँच" data-en="32 Videos + MCQ Tests + AI Answer Check">32 वीडियो + MCQ टेस्ट + AI हल जाँच</p>
+          </div>
+          <span class="font-mono text-headline-md text-light-on-surface tabular-nums">₹499</span>
+        </div>
+
+        <div class="border-t border-light-outline-variant pt-gutter-md flex items-center justify-between">
+          <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg" data-hi="कुल देय राशि" data-en="Total Payable">कुल देय राशि</span>
+          <span class="font-mono text-headline-md text-light-primary tabular-nums">₹499.00</span>
+        </div>
+      </article>
+
+      <!-- Payment Method Selection -->
+      <section class="flex flex-col gap-gutter-md">
+        <h2 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md" data-hi="भुगतान का माध्यम चुनें" data-en="Select Payment Method">भुगतान का माध्यम चुनें</h2>
+        <div class="flex flex-col gap-gutter-sm" role="radiogroup" aria-label="Payment method">
+          <label class="flex items-center justify-between p-gutter-md rounded-lg border border-light-primary bg-light-surface-container-lowest cursor-pointer">
+            <div class="flex items-center gap-gutter-md">
+              <input type="radio" name="payMethod" value="upi" checked class="text-light-primary focus:ring-light-primary">
+              <div>
+                <span class="font-headline text-label-lg text-light-on-surface block" data-design-text-token="label-lg">UPI (PhonePe / GPay / Paytm)</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm" data-hi="शून्य शुल्क • तुरंत सक्रिय" data-en="Zero fee • Instant activation">शून्य शुल्क • तुरंत सक्रिय</span>
+              </div>
+            </div>
+            <span class="material-symbols-outlined text-light-primary">qr_code_2</span>
+          </label>
+
+          <label class="flex items-center justify-between p-gutter-md rounded-lg border border-light-outline-variant bg-light-surface-container-lowest cursor-pointer">
+            <div class="flex items-center gap-gutter-md">
+              <input type="radio" name="payMethod" value="card" class="text-light-primary focus:ring-light-primary">
+              <div>
+                <span class="font-headline text-label-lg text-light-on-surface block" data-design-text-token="label-lg" data-hi="डेबिट / क्रेडिट कार्ड" data-en="Debit / Credit Card">डेबिट / क्रेडिट कार्ड</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Visa, Mastercard, RuPay</span>
+              </div>
+            </div>
+            <span class="material-symbols-outlined text-light-on-surface-variant">credit_card</span>
+          </label>
+        </div>
+      </section>
+
+      <button id="confirmPayBtn" type="button" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-md bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">lock</span>
+        <span data-design-text-token="label-lg" data-hi="₹499 भुगतान करें और अनलॉक करें" data-en="Pay ₹499 &amp; Unlock Now">₹499 भुगतान करें और अनलॉक करें</span>
+      </button>
+
+      <div id="paySuccess" hidden class="rounded-lg bg-light-success-container p-gutter-lg flex items-center gap-gutter-md text-light-on-success-container">
+        <span class="material-symbols-outlined text-headline-md">verified</span>
+        <div>
+          <h3 class="font-headline text-title-md" data-design-text-token="title-md" data-hi="भुगतान सफल!" data-en="Payment Successful!">भुगतान सफल!</h3>
+          <p class="font-body text-body-sm" data-design-text-token="body-sm" data-hi="आपका बैच अब अनलॉक हो गया है।" data-en="Your batch is now unlocked.">आपका बैच अब अनलॉक हो गया है।</p>
+        </div>
+      </div>
+
+      <p class="text-center font-body text-body-sm text-light-on-surface-variant flex items-center justify-center gap-1" data-design-text-token="body-sm">
+        <span class="material-symbols-outlined text-body-md" aria-hidden="true">verified_user</span>
+        <span data-hi="256-बिट एन्क्रिप्टेड सुरक्षित भुगतान" data-en="256-bit Encrypted Secure Payment">256-बिट एन्क्रिप्टेड सुरक्षित भुगतान</span>
+      </p>
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      let currentLang = 'hi';
+      document.getElementById('langToggle').addEventListener('click', function () {
+        currentLang = currentLang === 'hi' ? 'en' : 'hi';
+        document.documentElement.lang = currentLang;
+        document.querySelectorAll('[data-hi][data-en]').forEach(function (el) {
+          el.textContent = el.getAttribute('data-' + currentLang);
+        });
+      });
+
+      document.getElementById('confirmPayBtn').addEventListener('click', function () {
+        document.getElementById('paySuccess').hidden = false;
+      });
+    })();
+  </script>
+
+
+</body></html>

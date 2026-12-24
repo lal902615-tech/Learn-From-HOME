@@ -1,0 +1,253 @@
+<!DOCTYPE html><html lang="hi"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Learn From Home — AI हल जाँच और फीडबैक</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#003B1B',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#14532D',
+        'light-on-primary-container': '#87C695',
+        'light-secondary': '#904D00',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFEDD5',
+        'light-on-secondary-container': '#663500',
+        'light-tertiary': '#591D28',
+        'light-on-tertiary': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-success': '#14532D',
+        'light-on-success': '#FFFFFF',
+        'light-success-container': '#DCFCE7',
+        'light-on-success-container': '#00391A',
+        'light-background': '#F6FAF7',
+        'light-on-background': '#181D1B',
+        'light-surface': '#F6FAF7',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F0F5F2',
+        'light-surface-container': '#EBEFEC',
+        'light-surface-container-high': '#E5E9E6',
+        'light-on-surface': '#181D1B',
+        'light-on-surface-variant': '#404941',
+        'light-outline': '#717970',
+        'light-outline-variant': '#C0C9BE',
+        'dark-primary': '#96D5A3',
+        'dark-on-primary': '#00391A',
+        'dark-primary-container': '#14532D',
+        'dark-on-primary-container': '#87C695',
+        'dark-secondary': '#FFB77D',
+        'dark-on-secondary': '#4D2600',
+        'dark-secondary-container': '#D97707',
+        'dark-on-secondary-container': '#3C1C00',
+        'dark-tertiary': '#FFB2BB',
+        'dark-on-tertiary': '#571C27',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-success': '#96D5A3',
+        'dark-on-success': '#00391A',
+        'dark-success-container': '#14532D',
+        'dark-on-success-container': '#DCFCE7',
+        'dark-background': '#101413',
+        'dark-on-background': '#DFE3E1',
+        'dark-surface': '#101413',
+        'dark-surface-container-lowest': '#0A0F0E',
+        'dark-surface-container-low': '#181D1B',
+        'dark-surface-container': '#1C211F',
+        'dark-surface-container-high': '#262B29',
+        'dark-on-surface': '#DFE3E1',
+        'dark-on-surface-variant': '#C0C9BE',
+        'dark-outline': '#8A9389',
+        'dark-outline-variant': '#404941',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Manrope"', 'sans-serif'],
+        'headline': ['"Manrope"', 'sans-serif'],
+        'title': ['"Manrope"', 'sans-serif'],
+        'body': ['"Noto Sans Devanagari"', 'sans-serif'],
+        'label': ['"Manrope"', 'sans-serif'],
+        'mono': ['"Reddit Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Reddit+Mono:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[884px] max-w-md mx-auto flex flex-col bg-light-surface pb-24" data-stitch-vh="min-h-[884px]===min-h-screen">
+    <!-- Contextual Header -->
+    <header class="sticky top-0 z-20 bg-light-surface border-b border-light-outline-variant px-page-margin py-gutter-md flex items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-sm">
+        <a href="../student-home/StudentHome.html" aria-label="Back to Home" class="w-9 h-9 rounded-full bg-light-surface-container-lowest border border-light-outline-variant flex items-center justify-center text-light-on-surface hover:bg-light-surface-container-low">
+          <span class="material-symbols-outlined text-title-md">arrow_back</span>
+        </a>
+        <div>
+          <h1 class="font-headline text-title-md text-light-on-surface leading-tight" data-design-text-token="title-md" data-hi="AI हल जाँच और फीडबैक" data-en="AI Answer Check &amp; Feedback">AI हल जाँच और फीडबैक</h1>
+          <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm" data-hi="Image / PDF अपलोड करें व विचार दें" data-en="Upload Image / PDF &amp; Share Feedback">Image / PDF अपलोड करें व विचार दें</span>
+        </div>
+      </div>
+
+      <button id="langToggle" type="button" class="inline-flex items-center gap-1 px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant font-label text-label-sm text-light-primary">
+        <span class="material-symbols-outlined text-body-md" aria-hidden="true">translate</span>
+        <span data-design-text-token="label-sm">HI / EN</span>
+      </button>
+    </header>
+
+    <main class="flex-1 px-page-margin pt-gutter-lg flex flex-col gap-gutter-xl">
+      <!-- Upload Solved Answer (Image or PDF) for AI Mistake Detection -->
+      <section class="flex flex-col gap-gutter-md">
+        <div>
+          <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md" data-hi="अपने हल की जाँच करें (Image / PDF)" data-en="Check Your Solution (Image / PDF)">अपने हल की जाँच करें (Image / PDF)</h2>
+          <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm" data-hi="अपनी कॉपी की फोटो या PDF अपलोड करें — AI गलती पहचान कर सुधार बताएगा" data-en="Upload a photo or PDF of your notebook — AI detects mistakes &amp; guides correction">अपनी कॉपी की फोटो या PDF अपलोड करें — AI गलती पहचान कर सुधार बताएगा</p>
+        </div>
+
+        <div class="rounded-lg bg-light-surface-container-lowest border border-dashed border-light-primary p-gutter-lg flex flex-col items-center text-center gap-gutter-md">
+          <span class="w-12 h-12 rounded-full bg-light-success-container text-light-on-success-container flex items-center justify-center">
+            <span class="material-symbols-outlined text-headline-md">upload_file</span>
+          </span>
+          <div>
+            <span class="font-headline text-title-md text-light-on-surface block" data-design-text-token="title-md" data-hi="उत्तर पुस्तिका अपलोड करें" data-en="Upload Answer Sheet">उत्तर पुस्तिका अपलोड करें</span>
+            <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">JPG, PNG, या PDF (अधिकतम 10 MB)</span>
+          </div>
+          <label class="inline-flex items-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-md bg-light-primary text-light-on-primary font-label text-label-lg cursor-pointer hover:bg-light-primary-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">add_photo_alternate</span>
+            <span data-design-text-token="label-lg" data-hi="फाइल चुनें और जाँचें" data-en="Choose File &amp; Check">फाइल चुनें और जाँचें</span>
+            <input id="answerFile" type="file" accept="image/*,.pdf" class="sr-only">
+          </label>
+          <span id="uploadedFileName" class="font-mono text-mono-md text-light-primary" data-design-text-token="mono-md">Maths_Trigo_Solution.pdf</span>
+        </div>
+
+        <!-- AI Mistake Detection & Correction Guidance -->
+        <article class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+          <header class="flex items-center justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm text-light-primary">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">fact_check</span>
+              <h3 class="font-headline text-title-md" data-design-text-token="title-md" data-hi="AI जाँच एवं सुधार निर्देशन" data-en="AI Review &amp; Correction Guide">AI जाँच एवं सुधार निर्देशन</h3>
+            </div>
+            <span class="px-gutter-sm py-gutter-xs rounded bg-light-secondary-container text-light-on-secondary-container font-mono text-mono-md tabular-nums">7 / 10</span>
+          </header>
+
+          <div class="rounded-md bg-light-error-container p-gutter-md flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm text-light-on-error-container" data-design-text-token="label-sm" data-hi="चरण 3 में त्रुटि (Mistake Found)" data-en="Mistake Found in Step 3">चरण 3 में त्रुटि (Mistake Found)</span>
+            <p class="font-body text-body-md text-light-on-error-container" data-design-text-token="body-md" data-hi="आपने (a + b)² = a² + b² लिखा है, जबकि 2ab पद छूट गया है।" data-en="You wrote (a + b)² = a² + b², missing the 2ab term.">आपने (a + b)² = a² + b² लिखा है, जबकि 2ab पद छूट गया है।</p>
+          </div>
+
+          <div class="rounded-md bg-light-success-container p-gutter-md flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm text-light-on-success-container" data-design-text-token="label-sm" data-hi="सही सुधार तरीका (Correction)" data-en="Correct Method">सही सुधार तरीका (Correction)</span>
+            <p class="font-mono text-mono-md text-light-on-success-container tabular-nums" data-design-text-token="mono-md">(a + b)² = a² + 2ab + b² → उत्तर = 25</p>
+          </div>
+        </article>
+      </section>
+
+      <!-- Student / Visitor Feedback Form -->
+      <section class="flex flex-col gap-gutter-md">
+        <div>
+          <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md" data-hi="आपका फीडबैक (Feedback)" data-en="Your Feedback">आपका फीडबैक (Feedback)</h2>
+          <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm" data-hi="ऐप और क्लासेस के बारे में अपने विचार दर्ज करें (नामांकन आवश्यक नहीं)" data-en="Share your thoughts about the app and classes (No enrollment needed)">ऐप और क्लासेस के बारे में अपने विचार दर्ज करें (नामांकन आवश्यक नहीं)</p>
+        </div>
+
+        <form id="feedbackForm" class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm" data-hi="नाम या मोबाइल (वैकल्पिक)" data-en="Name or Mobile (Optional)">नाम या मोबाइल (वैकल्पिक)</span>
+            <input type="text" placeholder="जैसे: विकास / +91 98..." class="w-full rounded-md border border-light-outline-variant bg-light-surface px-gutter-md py-gutter-md font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary focus:outline-none">
+          </label>
+
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm" data-hi="आपके विचार / सुझाव" data-en="Your Thoughts / Suggestions">आपके विचार / सुझाव</span>
+            <textarea rows="3" placeholder="ऐप कैसा लगा? कोई सुधार या नया विषय चाहिए?" class="w-full rounded-md border border-light-outline-variant bg-light-surface px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary focus:outline-none"></textarea>
+          </label>
+
+          <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-md bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">rate_review</span>
+            <span data-design-text-token="label-lg" data-hi="फीडबैक भेजें" data-en="Submit Feedback">फीडबैक भेजें</span>
+          </button>
+
+          <p id="feedbackSuccess" hidden class="font-body text-body-sm text-light-on-success-container bg-light-success-container px-gutter-md py-gutter-sm rounded-md" data-design-text-token="body-sm" data-hi="धन्यवाद! आपका फीडबैक सुरक्षित हो गया है।" data-en="Thank you! Your feedback has been recorded.">धन्यवाद! आपका फीडबैक सुरक्षित हो गया है।</p>
+        </form>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      let currentLang = 'hi';
+      document.getElementById('langToggle').addEventListener('click', function () {
+        currentLang = currentLang === 'hi' ? 'en' : 'hi';
+        document.documentElement.lang = currentLang;
+        document.querySelectorAll('[data-hi][data-en]').forEach(function (el) {
+          el.textContent = el.getAttribute('data-' + currentLang);
+        });
+      });
+
+      document.getElementById('answerFile').addEventListener('change', function (e) {
+        if (e.target.files && e.target.files[0]) {
+          document.getElementById('uploadedFileName').textContent = e.target.files[0].name;
+        }
+      });
+
+      document.getElementById('feedbackForm').addEventListener('submit', function (e) {
+        e.preventDefault();
+        document.getElementById('feedbackSuccess').hidden = false;
+      });
+    })();
+  </script>
+
+
+</body></html>

@@ -1,0 +1,299 @@
+<!DOCTYPE html><html lang="hi"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Learn From Home — MCQ टेस्ट और तुरंत परिणाम</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#003B1B',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#14532D',
+        'light-on-primary-container': '#87C695',
+        'light-secondary': '#904D00',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFEDD5',
+        'light-on-secondary-container': '#663500',
+        'light-tertiary': '#591D28',
+        'light-on-tertiary': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-success': '#14532D',
+        'light-on-success': '#FFFFFF',
+        'light-success-container': '#DCFCE7',
+        'light-on-success-container': '#00391A',
+        'light-background': '#F6FAF7',
+        'light-on-background': '#181D1B',
+        'light-surface': '#F6FAF7',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F0F5F2',
+        'light-surface-container': '#EBEFEC',
+        'light-surface-container-high': '#E5E9E6',
+        'light-on-surface': '#181D1B',
+        'light-on-surface-variant': '#404941',
+        'light-outline': '#717970',
+        'light-outline-variant': '#C0C9BE',
+        'dark-primary': '#96D5A3',
+        'dark-on-primary': '#00391A',
+        'dark-primary-container': '#14532D',
+        'dark-on-primary-container': '#87C695',
+        'dark-secondary': '#FFB77D',
+        'dark-on-secondary': '#4D2600',
+        'dark-secondary-container': '#D97707',
+        'dark-on-secondary-container': '#3C1C00',
+        'dark-tertiary': '#FFB2BB',
+        'dark-on-tertiary': '#571C27',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-success': '#96D5A3',
+        'dark-on-success': '#00391A',
+        'dark-success-container': '#14532D',
+        'dark-on-success-container': '#DCFCE7',
+        'dark-background': '#101413',
+        'dark-on-background': '#DFE3E1',
+        'dark-surface': '#101413',
+        'dark-surface-container-lowest': '#0A0F0E',
+        'dark-surface-container-low': '#181D1B',
+        'dark-surface-container': '#1C211F',
+        'dark-surface-container-high': '#262B29',
+        'dark-on-surface': '#DFE3E1',
+        'dark-on-surface-variant': '#C0C9BE',
+        'dark-outline': '#8A9389',
+        'dark-outline-variant': '#404941',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Manrope"', 'sans-serif'],
+        'headline': ['"Manrope"', 'sans-serif'],
+        'title': ['"Manrope"', 'sans-serif'],
+        'body': ['"Noto Sans Devanagari"', 'sans-serif'],
+        'label': ['"Manrope"', 'sans-serif'],
+        'mono': ['"Reddit Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Reddit+Mono:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[884px] max-w-md mx-auto flex flex-col bg-light-surface pb-24" data-stitch-vh="min-h-[884px]===min-h-screen">
+    <!-- Contextual Task Flow Header -->
+    <header class="sticky top-0 z-20 bg-light-surface border-b border-light-outline-variant px-page-margin py-gutter-md flex items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-sm">
+        <a href="../student-home/StudentHome.html" aria-label="Back to Home" class="w-9 h-9 rounded-full bg-light-surface-container-lowest border border-light-outline-variant flex items-center justify-center text-light-on-surface hover:bg-light-surface-container-low">
+          <span class="material-symbols-outlined text-title-md">arrow_back</span>
+        </a>
+        <div>
+          <h1 class="font-headline text-title-md text-light-on-surface leading-tight" data-design-text-token="title-md" data-hi="विज्ञान मॉक टेस्ट #12" data-en="Science Mock Test #12">विज्ञान मॉक टेस्ट #12</h1>
+          <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm" data-hi="प्रश्न 1 / 2 • बहुविकल्पी" data-en="Question 1 / 2 • MCQ">प्रश्न 1 / 2 • बहुविकल्पी</span>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-gutter-sm">
+        <span class="inline-flex items-center gap-1 px-gutter-sm py-gutter-xs rounded bg-light-secondary-container text-light-on-secondary-container font-mono text-mono-md tabular-nums">
+          <span class="material-symbols-outlined text-body-md" aria-hidden="true">timer</span>
+          <span id="timerText">14:32</span>
+        </span>
+        <button id="langToggle" type="button" class="px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant font-label text-label-sm text-light-primary">
+          <span id="langLabel" data-design-text-token="label-sm">HI/EN</span>
+        </button>
+      </div>
+    </header>
+
+    <main class="flex-1 px-page-margin pt-gutter-lg flex flex-col gap-gutter-xl">
+      <!-- Active Test Section -->
+      <section id="testSection" class="flex flex-col gap-gutter-lg">
+        <!-- Question 1 -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between">
+            <span class="px-gutter-sm py-gutter-xs rounded bg-light-surface-container-low font-label text-label-sm text-light-primary" data-design-text-token="label-sm" data-hi="प्रश्न 01 • भौतिक विज्ञान" data-en="Q 01 • Physics">प्रश्न 01 • भौतिक विज्ञान</span>
+            <span class="font-mono text-mono-md text-light-on-surface-variant tabular-nums">+4 / -1</span>
+          </div>
+          <p class="font-body text-body-lg text-light-on-surface font-semibold text-pretty" data-design-text-token="body-lg" data-hi="मानव आँख में प्रकाश की मात्रा को नियंत्रित करने वाला भाग कौन सा है?" data-en="Which part of the human eye controls the amount of light entering it?">मानव आँख में प्रकाश की मात्रा को नियंत्रित करने वाला भाग कौन सा है?</p>
+
+          <div class="flex flex-col gap-gutter-sm" role="radiogroup" aria-label="Question 1 options">
+            <label class="mcq-option flex items-center gap-gutter-md p-gutter-md rounded-md border border-light-outline-variant bg-light-surface-container-lowest cursor-pointer hover:bg-light-surface-container-low transition-colors duration-state-change">
+              <input type="radio" name="q1" value="a" class="text-light-primary focus:ring-light-primary">
+              <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md" data-hi="A. कॉर्निया (Cornea)" data-en="A. Cornea">A. कॉर्निया (Cornea)</span>
+            </label>
+            <label class="mcq-option flex items-center gap-gutter-md p-gutter-md rounded-md border border-light-outline-variant bg-light-surface-container-lowest cursor-pointer hover:bg-light-surface-container-low transition-colors duration-state-change">
+              <input type="radio" name="q1" value="b" checked class="text-light-primary focus:ring-light-primary">
+              <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md" data-hi="B. आइरिस / परितारिका (Iris)" data-en="B. Iris">B. आइरिस / परितारिका (Iris)</span>
+            </label>
+            <label class="mcq-option flex items-center gap-gutter-md p-gutter-md rounded-md border border-light-outline-variant bg-light-surface-container-lowest cursor-pointer hover:bg-light-surface-container-low transition-colors duration-state-change">
+              <input type="radio" name="q1" value="c" class="text-light-primary focus:ring-light-primary">
+              <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md" data-hi="C. रेटिना (Retina)" data-en="C. Retina">C. रेटिना (Retina)</span>
+            </label>
+            <label class="mcq-option flex items-center gap-gutter-md p-gutter-md rounded-md border border-light-outline-variant bg-light-surface-container-lowest cursor-pointer hover:bg-light-surface-container-low transition-colors duration-state-change">
+              <input type="radio" name="q1" value="d" class="text-light-primary focus:ring-light-primary">
+              <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md" data-hi="D. ऑप्टिक तंत्रिका (Optic Nerve)" data-en="D. Optic Nerve">D. ऑप्टिक तंत्रिका (Optic Nerve)</span>
+            </label>
+          </div>
+        </article>
+
+        <!-- Question 2 -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between">
+            <span class="px-gutter-sm py-gutter-xs rounded bg-light-surface-container-low font-label text-label-sm text-light-primary" data-design-text-token="label-sm" data-hi="प्रश्न 02 • रसायन विज्ञान" data-en="Q 02 • Chemistry">प्रश्न 02 • रसायन विज्ञान</span>
+            <span class="font-mono text-mono-md text-light-on-surface-variant tabular-nums">+4 / -1</span>
+          </div>
+          <p class="font-body text-body-lg text-light-on-surface font-semibold text-pretty" data-design-text-token="body-lg" data-hi="शुद्ध जल का pH मान कितना होता है?" data-en="What is the pH value of pure water?">शुद्ध जल का pH मान कितना होता है?</p>
+
+          <div class="flex flex-col gap-gutter-sm" role="radiogroup" aria-label="Question 2 options">
+            <label class="mcq-option flex items-center gap-gutter-md p-gutter-md rounded-md border border-light-outline-variant bg-light-surface-container-lowest cursor-pointer hover:bg-light-surface-container-low transition-colors duration-state-change">
+              <input type="radio" name="q2" value="a" class="text-light-primary focus:ring-light-primary">
+              <span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">A. 5.5</span>
+            </label>
+            <label class="mcq-option flex items-center gap-gutter-md p-gutter-md rounded-md border border-light-outline-variant bg-light-surface-container-lowest cursor-pointer hover:bg-light-surface-container-low transition-colors duration-state-change">
+              <input type="radio" name="q2" value="b" class="text-light-primary focus:ring-light-primary">
+              <span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">B. 7.0</span>
+            </label>
+            <label class="mcq-option flex items-center gap-gutter-md p-gutter-md rounded-md border border-light-outline-variant bg-light-surface-container-lowest cursor-pointer hover:bg-light-surface-container-low transition-colors duration-state-change">
+              <input type="radio" name="q2" value="c" class="text-light-primary focus:ring-light-primary">
+              <span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">C. 8.4</span>
+            </label>
+          </div>
+        </article>
+
+        <button id="submitTestBtn" type="button" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-md bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">check_circle</span>
+          <span data-design-text-token="label-lg" data-hi="टेस्ट सबमिट करें और तुरंत परिणाम देखें" data-en="Submit Test &amp; View Instant Result">टेस्ट सबमिट करें और तुरंत परिणाम देखें</span>
+        </button>
+      </section>
+
+      <!-- Instant Result & AI Analysis Panel (Shown below / toggled on submit) -->
+      <section id="resultSection" class="flex flex-col gap-gutter-md">
+        <article class="rounded-lg bg-light-success-container border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+          <header class="flex items-center justify-between gap-gutter-sm">
+            <div>
+              <span class="font-label text-label-sm text-light-on-success-container" data-design-text-token="label-sm" data-hi="तुरंत परिणाम (Instant Result)" data-en="Instant Result">तुरंत परिणाम (Instant Result)</span>
+              <h2 id="scoreHeadline" class="font-headline text-display-lg-mobile text-light-on-success-container tabular-nums" data-design-text-token="display-lg-mobile">8 / 8 (100%)</h2>
+            </div>
+            <span class="w-12 h-12 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center">
+              <span class="material-symbols-outlined text-headline-md">emoji_events</span>
+            </span>
+          </header>
+          <div class="grid grid-cols-3 gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+            <div class="text-center">
+              <span class="font-mono text-mono-md text-light-on-success-container block tabular-nums" id="correctCount">2</span>
+              <span class="font-body text-body-sm text-light-on-success-container" data-design-text-token="body-sm" data-hi="सही" data-en="Correct">सही</span>
+            </div>
+            <div class="text-center">
+              <span class="font-mono text-mono-md text-light-on-success-container block tabular-nums" id="wrongCount">0</span>
+              <span class="font-body text-body-sm text-light-on-success-container" data-design-text-token="body-sm" data-hi="गलत" data-en="Wrong">गलत</span>
+            </div>
+            <div class="text-center">
+              <span class="font-mono text-mono-md text-light-on-success-container block tabular-nums">01:18</span>
+              <span class="font-body text-body-sm text-light-on-success-container" data-design-text-token="body-sm" data-hi="समय" data-en="Time">समय</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- AI Post-Test Decision -->
+        <article class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-sm">
+          <div class="flex items-center gap-gutter-sm text-light-primary">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">psychology</span>
+            <h3 class="font-headline text-title-md" data-design-text-token="title-md" data-hi="AI विश्लेषण और अगला कदम" data-en="AI Analysis &amp; Next Decision">AI विश्लेषण और अगला कदम</h3>
+          </div>
+          <p id="aiDecisionText" class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md" data-hi="शानदार प्रदर्शन! आपकी भौतिकी सटीकता 95% है। AI ने आपके लिए अगला स्तर &#39;विद्युत और चुंबकत्व&#39; अनलॉक किया है।" data-en="Great accuracy! AI has unlocked the next difficulty level: Electricity &amp; Magnetism.">शानदार प्रदर्शन! आपकी भौतिकी सटीकता 95% है। AI ने आपके लिए अगला स्तर &#39;विद्युत और चुंबकत्व&#39; अनलॉक किया है।</p>
+          <a href="../ai-doubt/AiDoubt.html" class="inline-flex items-center gap-1 font-label text-label-lg text-light-primary mt-gutter-xs">
+            <span data-design-text-token="label-lg" data-hi="AI से विस्तृत व्याख्या पूछें" data-en="Ask AI for detailed explanation">AI से विस्तृत व्याख्या पूछें</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+          </a>
+        </article>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      let currentLang = 'hi';
+      const langToggle = document.getElementById('langToggle');
+      langToggle.addEventListener('click', function () {
+        currentLang = currentLang === 'hi' ? 'en' : 'hi';
+        document.documentElement.lang = currentLang;
+        document.querySelectorAll('[data-hi][data-en]').forEach(function (el) {
+          el.textContent = el.getAttribute('data-' + currentLang);
+        });
+      });
+
+      const submitBtn = document.getElementById('submitTestBtn');
+      const resultSection = document.getElementById('resultSection');
+      const scoreHeadline = document.getElementById('scoreHeadline');
+      const correctCount = document.getElementById('correctCount');
+      const wrongCount = document.getElementById('wrongCount');
+
+      submitBtn.addEventListener('click', function () {
+        const q1 = document.querySelector('input[name="q1"]:checked');
+        const q2 = document.querySelector('input[name="q2"]:checked');
+        let correct = 0;
+        let wrong = 0;
+        if (q1 && q1.value === 'b') correct++; else if (q1) wrong++;
+        if (q2 && q2.value === 'b') correct++; else if (q2) wrong++;
+        const score = correct * 4 - wrong;
+        const pct = Math.max(0, Math.round((correct / 2) * 100));
+        scoreHeadline.textContent = score + ' / 8 (' + pct + '%)';
+        correctCount.textContent = String(correct);
+        wrongCount.textContent = String(wrong);
+        resultSection.scrollIntoView({ behavior: 'smooth' });
+      });
+    })();
+  </script>
+
+
+</body></html>

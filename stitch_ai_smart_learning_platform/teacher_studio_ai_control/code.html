@@ -1,0 +1,362 @@
+<!DOCTYPE html><html lang="hi"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Learn From Home — शिक्षक स्टूडियो और AI नियंत्रण</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#003B1B',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#14532D',
+        'light-on-primary-container': '#87C695',
+        'light-secondary': '#904D00',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFEDD5',
+        'light-on-secondary-container': '#663500',
+        'light-tertiary': '#591D28',
+        'light-on-tertiary': '#FFFFFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-success': '#14532D',
+        'light-on-success': '#FFFFFF',
+        'light-success-container': '#DCFCE7',
+        'light-on-success-container': '#00391A',
+        'light-background': '#F6FAF7',
+        'light-on-background': '#181D1B',
+        'light-surface': '#F6FAF7',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F0F5F2',
+        'light-surface-container': '#EBEFEC',
+        'light-surface-container-high': '#E5E9E6',
+        'light-on-surface': '#181D1B',
+        'light-on-surface-variant': '#404941',
+        'light-outline': '#717970',
+        'light-outline-variant': '#C0C9BE',
+        'dark-primary': '#96D5A3',
+        'dark-on-primary': '#00391A',
+        'dark-primary-container': '#14532D',
+        'dark-on-primary-container': '#87C695',
+        'dark-secondary': '#FFB77D',
+        'dark-on-secondary': '#4D2600',
+        'dark-secondary-container': '#D97707',
+        'dark-on-secondary-container': '#3C1C00',
+        'dark-tertiary': '#FFB2BB',
+        'dark-on-tertiary': '#571C27',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-success': '#96D5A3',
+        'dark-on-success': '#00391A',
+        'dark-success-container': '#14532D',
+        'dark-on-success-container': '#DCFCE7',
+        'dark-background': '#101413',
+        'dark-on-background': '#DFE3E1',
+        'dark-surface': '#101413',
+        'dark-surface-container-lowest': '#0A0F0E',
+        'dark-surface-container-low': '#181D1B',
+        'dark-surface-container': '#1C211F',
+        'dark-surface-container-high': '#262B29',
+        'dark-on-surface': '#DFE3E1',
+        'dark-on-surface-variant': '#C0C9BE',
+        'dark-outline': '#8A9389',
+        'dark-outline-variant': '#404941',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Manrope"', 'sans-serif'],
+        'headline': ['"Manrope"', 'sans-serif'],
+        'title': ['"Manrope"', 'sans-serif'],
+        'body': ['"Noto Sans Devanagari"', 'sans-serif'],
+        'label': ['"Manrope"', 'sans-serif'],
+        'mono': ['"Reddit Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Reddit+Mono:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[884px] max-w-md mx-auto flex flex-col bg-light-surface pb-12" data-stitch-vh="min-h-[884px]===min-h-screen">
+    <!-- Contextual Teacher Header -->
+    <header class="sticky top-0 z-20 bg-light-surface border-b border-light-outline-variant px-page-margin py-gutter-md flex items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-sm">
+        <a href="../student-home/StudentHome.html" aria-label="Back to Student View" class="w-9 h-9 rounded-full bg-light-surface-container-lowest border border-light-outline-variant flex items-center justify-center text-light-on-surface hover:bg-light-surface-container-low">
+          <span class="material-symbols-outlined text-title-md">arrow_back</span>
+        </a>
+        <div>
+          <h1 class="font-headline text-title-md text-light-on-surface leading-tight" data-design-text-token="title-md" data-hi="शिक्षक स्टूडियो" data-en="Teacher Studio">शिक्षक स्टूडियो</h1>
+          <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm" data-hi="वीडियो, पेड कंटेंट व AI रिपोर्ट" data-en="Videos, Paid Control &amp; AI">वीडियो, पेड कंटेंट व AI रिपोर्ट</span>
+        </div>
+      </div>
+
+      <button id="langToggle" type="button" class="inline-flex items-center gap-1 px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container-lowest border border-light-outline-variant font-label text-label-sm text-light-primary">
+        <span class="material-symbols-outlined text-body-md" aria-hidden="true">translate</span>
+        <span data-design-text-token="label-sm">HI / EN</span>
+      </button>
+    </header>
+
+    <main class="flex-1 px-page-margin pt-gutter-lg flex flex-col gap-gutter-xl">
+      <!-- AI Class Insight & Decision -->
+      <article class="rounded-lg bg-light-primary text-light-on-primary p-gutter-lg flex flex-col gap-gutter-sm">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">analytics</span>
+            <h2 class="font-headline text-title-md" data-design-text-token="title-md" data-hi="AI कक्षा निर्णय (Auto-Insight)" data-en="AI Class Decision (Auto-Insight)">AI कक्षा निर्णय (Auto-Insight)</h2>
+          </div>
+          <span class="px-gutter-sm py-gutter-xs rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-sm" data-design-text-token="label-sm" data-hi="ओनर मोड" data-en="Owner Mode">ओनर मोड</span>
+        </div>
+        <p class="font-body text-body-md text-pretty" data-design-text-token="body-md" data-hi="68% छात्रों ने &#39;त्रिकोणमिति&#39; में कम अंक प्राप्त किए। AI सुझाव: आज शाम 6 बजे 20 मिनट की लाइव रिवीजन क्लास शेड्यूल करें।" data-en="68% of students scored low in Trigonometry. AI Recommendation: Schedule a 20-min live revision class today at 6 PM.">68% छात्रों ने &#39;त्रिकोणमिति&#39; में कम अंक प्राप्त किए। AI सुझाव: आज शाम 6 बजे 20 मिनट की लाइव रिवीजन क्लास शेड्यूल करें।</p>
+      </article>
+
+      <!-- App Master Control (Owner Permissions & Locks) -->
+      <section class="flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <h2 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md" data-hi="ऐप मास्टर नियंत्रण (आपका कंट्रोल)" data-en="App Master Control (Your Control)">ऐप मास्टर नियंत्रण (आपका कंट्रोल)</h2>
+          <span class="inline-flex items-center gap-1 px-gutter-sm py-gutter-xs rounded bg-light-success-container text-light-on-success-container font-label text-label-sm">
+            <span class="material-symbols-outlined text-body-sm" aria-hidden="true">verified_user</span>
+            <span data-design-text-token="label-sm" data-hi="पूर्ण नियंत्रण" data-en="Full Control">पूर्ण नियंत्रण</span>
+          </span>
+        </div>
+
+        <form id="masterControlForm" class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+          <label class="flex items-center justify-between gap-gutter-sm py-gutter-xs border-b border-light-outline-variant cursor-pointer">
+            <div>
+              <span class="font-label text-label-lg text-light-on-surface block" data-design-text-token="label-lg" data-hi="ऐप लाइव स्थिति" data-en="App Live Status">ऐप लाइव स्थिति</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm" data-hi="छात्रों के लिए ऐप चालू या बंद करें" data-en="Turn app ON or Maintenance mode">छात्रों के लिए ऐप चालू या बंद करें</span>
+            </div>
+            <input type="checkbox" checked class="w-5 h-5 rounded text-light-primary focus:ring-light-primary">
+          </label>
+
+          <label class="flex items-center justify-between gap-gutter-sm py-gutter-xs border-b border-light-outline-variant cursor-pointer">
+            <div>
+              <span class="font-label text-label-lg text-light-on-surface block" data-design-text-token="label-lg" data-hi="नया नामांकन (Enrollment)" data-en="New Student Enrollment">नया नामांकन (Enrollment)</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm" data-hi="केवल आपकी अनुमति से अकाउंट सक्रिय हो" data-en="Require owner approval or keep open">केवल आपकी अनुमति से अकाउंट सक्रिय हो</span>
+            </div>
+            <input type="checkbox" checked class="w-5 h-5 rounded text-light-primary focus:ring-light-primary">
+          </label>
+
+          <label class="flex items-center justify-between gap-gutter-sm py-gutter-xs border-b border-light-outline-variant cursor-pointer">
+            <div>
+              <span class="font-label text-label-lg text-light-on-surface block" data-design-text-token="label-lg" data-hi="पेड कंटेंट लॉक" data-en="Paid Content Paywall Lock">पेड कंटेंट लॉक</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm" data-hi="पेमेंट के बिना पेड वीडियो व टेस्ट लॉक रहें" data-en="Lock paid videos &amp; tests until paid">पेमेंट के बिना पेड वीडियो व टेस्ट लॉक रहें</span>
+            </div>
+            <input type="checkbox" checked class="w-5 h-5 rounded text-light-primary focus:ring-light-primary">
+          </label>
+
+          <label class="flex items-center justify-between gap-gutter-sm py-gutter-xs border-b border-light-outline-variant cursor-pointer">
+            <div>
+              <span class="font-label text-label-lg text-light-on-surface block" data-design-text-token="label-lg" data-hi="AI उत्तर व हल जाँच नियंत्रण" data-en="AI Doubt &amp; Check Control">AI उत्तर व हल जाँच नियंत्रण</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm" data-hi="AI सुझाव पहले आपको दिखाएं या सीधे छात्र को" data-en="Auto-reply or hold for teacher review">AI सुझाव पहले आपको दिखाएं या सीधे छात्र को</span>
+            </div>
+            <input type="checkbox" checked class="w-5 h-5 rounded text-light-primary focus:ring-light-primary">
+          </label>
+
+          <label class="flex items-center justify-between gap-gutter-sm py-gutter-xs border-b border-light-outline-variant cursor-pointer">
+            <div>
+              <span class="font-label text-label-lg text-light-on-surface block" data-design-text-token="label-lg" data-hi="लाइव चैट मॉडरेशन" data-en="Live Chat Moderation">लाइव चैट मॉडरेशन</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm" data-hi="केवल शिक्षक द्वारा स्वीकृत संदेश दिखें" data-en="Allow student chat or mute class">केवल शिक्षक द्वारा स्वीकृत संदेश दिखें</span>
+            </div>
+            <input type="checkbox" checked class="w-5 h-5 rounded text-light-primary focus:ring-light-primary">
+          </label>
+
+          <!-- Owner PIN Lock Control -->
+          <div class="rounded-md bg-light-surface-container-low p-gutter-md flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <div>
+                <span class="font-label text-label-lg text-light-on-surface block" data-design-text-token="label-lg" data-hi="शिक्षक सुरक्षा PIN (Owner Lock)" data-en="Teacher Security PIN (Owner Lock)">शिक्षक सुरक्षा PIN (Owner Lock)</span>
+                <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm" data-hi="स्टूडियो खोलने के लिए 4-अंकीय PIN आवश्यक" data-en="Require 4-digit PIN to open Studio">स्टूडियो खोलने के लिए 4-अंकीय PIN आवश्यक</span>
+              </div>
+              <input id="teacherPinToggle" type="checkbox" checked class="w-5 h-5 rounded text-light-primary focus:ring-light-primary">
+            </div>
+            <div class="flex items-center gap-gutter-sm">
+              <div class="relative flex-1 flex items-center">
+                <span aria-hidden="true" class="material-symbols-outlined absolute left-3 text-light-on-surface-variant text-title-md">pin</span>
+                <input id="teacherPinInput" type="password" maxlength="4" inputmode="numeric" value="2580" aria-label="4-digit Teacher PIN" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest pl-10 pr-gutter-md py-gutter-sm font-mono text-mono-md text-light-on-surface tracking-widest focus:border-light-primary focus:ring-1 focus:ring-light-primary focus:outline-none">
+              </div>
+              <button id="togglePinVisBtn" type="button" class="px-gutter-md py-gutter-sm rounded-md bg-light-surface-container-lowest border border-light-outline-variant font-label text-label-sm text-light-on-surface hover:bg-light-surface-container" data-design-text-token="label-sm" data-hi="देखें" data-en="Show">देखें</button>
+            </div>
+          </div>
+
+          <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-md bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">lock</span>
+            <span data-design-text-token="label-lg" data-hi="नियंत्रण सेव करें (Save Controls)" data-en="Save Master Controls">नियंत्रण सेव करें (Save Controls)</span>
+          </button>
+
+          <p id="masterSaveMsg" hidden class="font-body text-body-sm text-light-on-success-container bg-light-success-container px-gutter-md py-gutter-sm rounded-md" data-design-text-token="body-sm" data-hi="ऐप के सभी मास्टर नियंत्रण अपडेट हो गए हैं!" data-en="All app master controls updated!">ऐप के सभी मास्टर नियंत्रण अपडेट हो गए हैं!</p>
+        </form>
+      </section>
+
+      <!-- Upload Live or Recorded Video + Paid/Free Toggle -->
+      <section class="flex flex-col gap-gutter-md">
+        <h2 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md" data-hi="लाइव / रिकार्डेड वीडियो अपलोड करें" data-en="Upload Live / Recorded Video">लाइव / रिकार्डेड वीडियो अपलोड करें</h2>
+        <form id="uploadForm" class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+          <label class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm" data-hi="वीडियो / कक्षा का शीर्षक" data-en="Video / Class Title">वीडियो / कक्षा का शीर्षक</span>
+            <input type="text" value="त्रिकोणमिति रिवीजन लाइव क्लास" class="w-full rounded-md border border-light-outline-variant bg-light-surface px-gutter-md py-gutter-md font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary focus:outline-none">
+          </label>
+
+          <div class="grid grid-cols-2 gap-gutter-sm">
+            <label class="flex items-center gap-gutter-sm p-gutter-md rounded-md border border-light-outline-variant bg-light-surface cursor-pointer">
+              <input type="radio" name="videoType" value="live" checked class="text-light-primary focus:ring-light-primary">
+              <span class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm" data-hi="लाइव क्लास" data-en="Live Class">लाइव क्लास</span>
+            </label>
+            <label class="flex items-center gap-gutter-sm p-gutter-md rounded-md border border-light-outline-variant bg-light-surface cursor-pointer">
+              <input type="radio" name="videoType" value="recorded" class="text-light-primary focus:ring-light-primary">
+              <span class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm" data-hi="रिकार्डेड" data-en="Recorded">रिकार्डेड</span>
+            </label>
+          </div>
+
+          <!-- Paid / Free Content Control -->
+          <div class="rounded-md bg-light-surface-container-low p-gutter-md flex items-center justify-between gap-gutter-sm">
+            <div>
+              <span class="font-label text-label-lg text-light-on-surface block" data-design-text-token="label-lg" data-hi="पेड कंटेंट (Paid)" data-en="Paid Content">पेड कंटेंट (Paid)</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm" data-hi="शुल्क निर्धारित करें (₹)" data-en="Set price in ₹">शुल्क निर्धारित करें (₹)</span>
+            </div>
+            <div class="flex items-center gap-gutter-sm">
+              <input id="priceInput" type="number" value="499" class="w-20 rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-gutter-sm py-gutter-xs font-mono text-mono-md text-light-on-surface tabular-nums text-right">
+              <input id="paidToggle" type="checkbox" checked class="w-5 h-5 rounded text-light-primary focus:ring-light-primary">
+            </div>
+          </div>
+
+          <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-md bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">cloud_upload</span>
+            <span data-design-text-token="label-lg" data-hi="प्रकाशित करें (Publish)" data-en="Publish Content">प्रकाशित करें (Publish)</span>
+          </button>
+
+          <p id="publishMsg" hidden class="font-body text-body-sm text-light-on-success-container bg-light-success-container px-gutter-md py-gutter-sm rounded-md" data-design-text-token="body-sm" data-hi="कंटेंट सफलतापूर्वक प्रकाशित हो गया!" data-en="Content published successfully!">कंटेंट सफलतापूर्वक प्रकाशित हो गया!</p>
+        </form>
+      </section>
+
+      <!-- Quick Create MCQ Test -->
+      <section class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg flex items-center justify-between gap-gutter-md">
+        <div>
+          <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md" data-hi="नया MCQ टेस्ट बनाएं" data-en="Create New MCQ Test">नया MCQ टेस्ट बनाएं</h3>
+          <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm" data-hi="AI से प्रश्न जेनरेट करें या अपलोड करें" data-en="Generate questions with AI or upload">AI से प्रश्न जेनरेट करें या अपलोड करें</p>
+        </div>
+        <a href="../mcq-test/McqTest.html" class="px-gutter-md py-gutter-sm rounded-md bg-light-secondary text-light-on-secondary font-label text-label-sm shrink-0" data-design-text-token="label-sm" data-hi="टेस्ट जोड़ें" data-en="Add Test">टेस्ट जोड़ें</a>
+      </section>
+
+      <!-- Unenrolled Visitors Contact, Activity & Feedback Log -->
+      <section class="flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <h2 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md" data-hi="बिना नामांकन वाले छात्र (Activity &amp; Leads)" data-en="Unenrolled Visitors (Activity &amp; Leads)">बिना नामांकन वाले छात्र (Activity &amp; Leads)</h2>
+          <span class="px-gutter-sm py-gutter-xs rounded bg-light-secondary-container text-light-on-secondary-container font-mono text-mono-md tabular-nums">18</span>
+        </div>
+
+        <article class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-sm">
+          <div class="flex items-center justify-between">
+            <span class="font-headline text-label-lg text-light-on-surface" data-design-text-token="label-lg">विकास पटेल • +91 98260 11234</span>
+            <span class="font-mono text-body-sm text-light-on-surface-variant tabular-nums">12m ago</span>
+          </div>
+          <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm" data-hi="देखा: विज्ञान लाइव क्लास (6 min), गणित बैच • फीडबैक: &#39;डेमो क्लास अच्छी लगी&#39;" data-en="Viewed: Science Live (6 min), Maths Batch • Feedback: &#39;Liked the demo class&#39;">देखा: विज्ञान लाइव क्लास (6 min), गणित बैच • फीडबैक: &#39;डेमो क्लास अच्छी लगी&#39;</p>
+        </article>
+
+        <article class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md flex flex-col gap-gutter-sm">
+          <div class="flex items-center justify-between">
+            <span class="font-headline text-label-lg text-light-on-surface" data-design-text-token="label-lg">अंकिता सिंह • ankita.s@gmail.com</span>
+            <span class="font-mono text-body-sm text-light-on-surface-variant tabular-nums">35m ago</span>
+          </div>
+          <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm" data-hi="देखा: MCQ टेस्ट #12, AI हल जाँच • स्थिति: नामांकन लंबित" data-en="Viewed: MCQ Test #12, AI Answer Check • Status: Not enrolled">देखा: MCQ टेस्ट #12, AI हल जाँच • स्थिति: नामांकन लंबित</p>
+        </article>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      let currentLang = 'hi';
+      document.getElementById('langToggle').addEventListener('click', function () {
+        currentLang = currentLang === 'hi' ? 'en' : 'hi';
+        document.documentElement.lang = currentLang;
+        document.querySelectorAll('[data-hi][data-en]').forEach(function (el) {
+          el.textContent = el.getAttribute('data-' + currentLang);
+        });
+      });
+
+      const paidToggle = document.getElementById('paidToggle');
+      const priceInput = document.getElementById('priceInput');
+      paidToggle.addEventListener('change', function () {
+        priceInput.disabled = !paidToggle.checked;
+        if (!paidToggle.checked) priceInput.value = '0';
+        else if (priceInput.value === '0') priceInput.value = '499';
+      });
+
+      const teacherPinInput = document.getElementById('teacherPinInput');
+      const togglePinVisBtn = document.getElementById('togglePinVisBtn');
+      togglePinVisBtn.addEventListener('click', function () {
+        const show = teacherPinInput.type === 'password';
+        teacherPinInput.type = show ? 'text' : 'password';
+        togglePinVisBtn.setAttribute('data-hi', show ? 'छुपाएं' : 'देखें');
+        togglePinVisBtn.setAttribute('data-en', show ? 'Hide' : 'Show');
+        togglePinVisBtn.textContent = togglePinVisBtn.getAttribute('data-' + currentLang);
+      });
+
+      document.getElementById('masterControlForm').addEventListener('submit', function (e) {
+        e.preventDefault();
+        document.getElementById('masterSaveMsg').hidden = false;
+      });
+
+      document.getElementById('uploadForm').addEventListener('submit', function (e) {
+        e.preventDefault();
+        document.getElementById('publishMsg').hidden = false;
+      });
+    })();
+  </script>
+
+
+</body></html>
