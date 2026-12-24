@@ -1,7 +1,479 @@
-<!DOCTYPE html>
-<html>
-<head>
-  <meta http-equiv="refresh" content="0; url=screens/home/Home.html">
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Learn From HOME — Live K–12 Workshops &amp; Mentor Office Hours</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="c5bdb1d8b3bf1b85===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#CA8A04',
+        'sand': '#FDFBF7',
+        'light-primary': '#005C55',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0F766E',
+        'light-on-primary-container': '#A3FAEF',
+        'light-secondary': '#466460',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#C5E6E1',
+        'light-on-secondary-container': '#4A6864',
+        'light-tertiary': '#7F4025',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#9C573A',
+        'light-on-tertiary-container': '#FFE5DB',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F7FAF8',
+        'light-on-background': '#181C1C',
+        'light-surface': '#F7FAF8',
+        'light-surface-dim': '#D7DBD9',
+        'light-surface-bright': '#F7FAF8',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1F4F3',
+        'light-surface-container': '#EBEFED',
+        'light-surface-container-high': '#E5E9E7',
+        'light-surface-container-highest': '#E0E3E1',
+        'light-on-surface': '#181C1C',
+        'light-surface-variant': '#D9E5E2',
+        'light-on-surface-variant': '#3E4947',
+        'light-outline': '#6E7977',
+        'light-outline-variant': '#BDC9C6',
+        'light-inverse-surface': '#2D3130',
+        'light-inverse-on-surface': '#EEF1F0',
+        'light-inverse-primary': '#80D5CB',
+        'dark-primary': '#80D5CB',
+        'dark-on-primary': '#003733',
+        'dark-primary-container': '#0F766E',
+        'dark-on-primary-container': '#A3FAEF',
+        'dark-secondary': '#ACCDC8',
+        'dark-on-secondary': '#173532',
+        'dark-secondary-container': '#304E4B',
+        'dark-on-secondary-container': '#9EBFBA',
+        'dark-tertiary': '#FFB598',
+        'dark-on-tertiary': '#552007',
+        'dark-tertiary-container': '#9C573A',
+        'dark-on-tertiary-container': '#FFE5DB',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#101414',
+        'dark-on-background': '#E0E3E1',
+        'dark-surface': '#101414',
+        'dark-surface-dim': '#101414',
+        'dark-surface-bright': '#363A39',
+        'dark-surface-container-lowest': '#0B0F0E',
+        'dark-surface-container-low': '#181C1C',
+        'dark-surface-container': '#1C2020',
+        'dark-surface-container-high': '#262B2A',
+        'dark-surface-container-highest': '#313635',
+        'dark-on-surface': '#E0E3E1',
+        'dark-surface-variant': '#3E4947',
+        'dark-on-surface-variant': '#BDC9C6',
+        'dark-outline': '#889391',
+        'dark-outline-variant': '#3E4947',
+        'dark-inverse-surface': '#E0E3E1',
+        'dark-inverse-on-surface': '#2D3130',
+        'dark-inverse-primary': '#006A63',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-md': '48px',
+        'section-lg': '72px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Space Grotesk"', 'sans-serif'],
+        'headline': ['"Space Grotesk"', 'sans-serif'],
+        'title': ['"Space Grotesk"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Space Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '58px', letterSpacing: '-1.0px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '23px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
 </head>
-<body></body>
-</html>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Compact Top Navigation -->
+    <header class="border-b border-light-outline-variant bg-light-surface">
+      <div class="max-w-7xl mx-auto px-page-margin py-gutter-md flex items-center justify-between gap-gutter-lg">
+        <a href="#" class="inline-flex items-center gap-gutter-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary rounded">
+          <span class="inline-flex items-center justify-center w-9 h-9 rounded bg-light-primary text-light-on-primary">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">menu_book</span>
+          </span>
+          <span class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Learn From HOME</span>
+        </a>
+
+        <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-gutter-xl">
+          <a href="#tracks" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Tracks</span>
+          </a>
+          <a href="#rhythm" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Weekly rhythm</span>
+          </a>
+          <a href="#setup" class="font-body text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Home setup</span>
+          </a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm">
+          <!-- COMPONENT: button-secondary -->
+          <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center px-gutter-lg py-gutter-sm rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-label-lg hover:bg-light-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Parent sign in</span>
+          </button>
+
+          <!-- COMPONENT: button-primary -->
+          <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" onclick="document.getElementById(&#39;tracks&#39;).scrollIntoView({ behavior: &#39;smooth&#39; })" class="inline-flex items-center justify-center px-gutter-lg py-gutter-sm rounded bg-light-primary text-light-on-primary font-body text-label-lg hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Book free trial</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <!-- Bold Typographic Hero + Inline Weekly Rhythm Preview -->
+      <section id="rhythm" class="bg-sand border-b border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-page-margin py-section-lg grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-6 flex flex-col items-start gap-gutter-lg">
+            <!-- COMPONENT: chip-with-icon -->
+            <button data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" type="button" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-label-sm hover:border-light-primary transition-colors duration-state-change ease-state-change">
+              <span class="material-symbols-outlined text-label-sm text-light-primary" aria-hidden="true">schedule</span>
+              <span data-design-text-token="label-sm">45-min daily blocks · Grades 4–12</span>
+            </button>
+
+            <!-- COMPONENT: typography-display -->
+            <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-headline text-display-lg-mobile lg:text-display-lg text-light-on-surface text-balance">Structured 45-minute sessions from your kitchen table.</h1>
+
+            <!-- COMPONENT: typography-body -->
+            <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty">Live cohort workshops and 1-on-1 mentor office hours help K–12 students build real skills at home on a steady weekly rhythm.</p>
+
+            <div class="flex flex-wrap items-center gap-gutter-md">
+              <!-- COMPONENT: button-with-icon -->
+              <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" onclick="document.getElementById(&#39;tracks&#39;).scrollIntoView({ behavior: &#39;smooth&#39; })" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded bg-light-primary text-light-on-primary font-body text-label-lg hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">videocam</span>
+                <span data-design-text-token="label-lg">Join live workshop</span>
+              </button>
+
+              <!-- COMPONENT: button-secondary -->
+              <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" onclick="document.getElementById(&#39;setup&#39;).scrollIntoView({ behavior: &#39;smooth&#39; })" class="inline-flex items-center justify-center px-gutter-lg py-gutter-sm rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-label-lg hover:bg-light-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-lg">See how home setup works</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="lg:col-span-6 flex flex-col gap-gutter-md">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCtgg80jOaWrCWRnW0We_aaD4FPgFAIGrG_LcFMXiJpmqR3QPg2S0Gl7g_PcbzXb89Ro5-KPkSzOe2zaao4x1KyfVlmBcczDfg46MkNQoMPmTCaiOi9h-qztoEPJg1UWTcr6n3t_vs4tQ0I7dwbs-6MIhXelJyHahofkHDh8Vtf4GvtCdZeyqCyzaMFJIBHrqJbsyxuk-K3fZe0pJCJ2vGc_DKhfggeeOFmfjgtIJJVksjcRzPthOSd" alt="Student studying at a sunlit wooden kitchen table with a notebook and laptop" class="w-full aspect-video object-cover rounded-lg border border-light-outline-variant" data-stitch-original-src="52dc4c99a12ff810===../../images/hero_home_study.jpg">
+
+            <!-- Inline Weekly Rhythm Preview Card -->
+            <div class="rounded-lg border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg flex flex-col gap-gutter-sm">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">This week’s live rhythm</span>
+                <span class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-mono text-mono-sm" data-design-text-token="mono-sm">
+                  Max 6 students
+                </span>
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-sm pt-gutter-xs">
+                <div class="rounded border border-light-outline-variant bg-light-surface-container-low p-gutter-sm flex flex-col gap-gutter-xs">
+                  <span class="font-mono text-mono-sm text-light-primary tabular-nums" data-design-text-token="mono-sm">Tue 4:00 PM</span>
+                  <span class="font-body text-label-lg text-light-on-surface" data-design-text-token="label-lg">Applied Python</span>
+                </div>
+                <div class="rounded border border-light-outline-variant bg-light-surface-container-low p-gutter-sm flex flex-col gap-gutter-xs">
+                  <span class="font-mono text-mono-sm text-light-primary tabular-nums" data-design-text-token="mono-sm">Wed 3:30 PM</span>
+                  <span class="font-body text-label-lg text-light-on-surface" data-design-text-token="label-lg">Visual Storytelling</span>
+                </div>
+                <div class="rounded border border-light-outline-variant bg-light-surface-container-low p-gutter-sm flex flex-col gap-gutter-xs">
+                  <span class="font-mono text-mono-sm text-light-primary tabular-nums" data-design-text-token="mono-sm">Thu 4:30 PM</span>
+                  <span class="font-body text-label-lg text-light-on-surface" data-design-text-token="label-lg">Algebra II Lab</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4-Card Curriculum Strip -->
+      <section id="tracks" class="max-w-7xl mx-auto px-page-margin py-section-lg flex flex-col gap-gutter-xl">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs">
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">
+              Starter tracks open this week
+            </h2>
+            <p class="font-body text-body-md text-light-on-surface-variant max-w-prose" data-design-text-token="body-md">
+              Each track combines two live 45-minute cohort workshops with optional 1-on-1 mentor office hours.
+            </p>
+          </div>
+
+          <!-- Subject Filter Chips -->
+          <div class="flex flex-wrap items-center gap-gutter-sm" role="group" aria-label="Filter tracks by subject">
+            <button data-component-id="chip-filter-active" data-component-type="chip" data-component-variant="filter" aria-pressed="true" data-filter="all" type="button" class="filter-chip inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-body text-label-sm transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-sm">All tracks</span>
+            </button>
+            <button data-component-id="chip-action" data-component-type="chip" data-component-variant="action" aria-pressed="false" data-filter="stem" type="button" class="filter-chip inline-flex items-center px-gutter-md py-gutter-xs rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-label-sm hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-sm">STEM &amp; Math</span>
+            </button>
+            <button data-component-id="chip-action" data-component-type="chip" data-component-variant="action" aria-pressed="false" data-filter="arts" type="button" class="filter-chip inline-flex items-center px-gutter-md py-gutter-xs rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-label-sm hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-sm">Writing &amp; Arts</span>
+            </button>
+            <button data-component-id="chip-action" data-component-type="chip" data-component-variant="action" aria-pressed="false" data-filter="coding" type="button" class="filter-chip inline-flex items-center px-gutter-md py-gutter-xs rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-label-sm hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-sm">Coding</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Enrollment feedback banner (progressive disclosure) -->
+        <div id="reserve-banner" hidden class="rounded-lg border border-light-primary bg-light-secondary-container text-light-on-secondary-container px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">check_circle</span>
+            <span id="reserve-banner-text" class="font-body text-body-md" data-design-text-token="body-md">Trial seat held.</span>
+          </div>
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Dismiss confirmation" onclick="document.getElementById(&#39;reserve-banner&#39;).hidden = true" class="inline-flex items-center justify-center w-8 h-8 rounded hover:bg-light-surface-container-lowest transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+          </button>
+        </div>
+
+        <div id="track-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+          <!-- Track 1 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-category="coding" class="track-card h-full rounded-lg border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm">
+              <header class="flex flex-col gap-gutter-xs">
+                <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">Grades 8–12 · Tue &amp; Thu 4:00 PM</span>
+                <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Applied Python for Data</h3>
+              </header>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Build real notebook projects using clean datasets with live mentor feedback.
+              </p>
+            </div>
+            <footer class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+              <span class="font-mono text-mono-sm text-light-primary tabular-nums" data-design-text-token="mono-sm">6 seats left</span>
+              <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" onclick="reserveTrack(&#39;Applied Python for Data&#39;)" class="inline-flex items-center justify-center px-gutter-md py-gutter-sm rounded border border-light-outline-variant bg-light-surface-container-low text-light-on-surface font-body text-label-lg hover:bg-light-surface-container transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-lg">Reserve seat</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Track 2 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-category="stem" class="track-card h-full rounded-lg border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm">
+              <header class="flex flex-col gap-gutter-xs">
+                <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">Grades 9–11 · Mon &amp; Wed 4:30 PM</span>
+                <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Algebra II Lab</h3>
+              </header>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Live problem-solving workshops with guided graphing practice from your home desk.
+              </p>
+            </div>
+            <footer class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+              <span class="font-mono text-mono-sm text-light-primary tabular-nums" data-design-text-token="mono-sm">4 seats left</span>
+              <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" onclick="reserveTrack(&#39;Algebra II Lab&#39;)" class="inline-flex items-center justify-center px-gutter-md py-gutter-sm rounded border border-light-outline-variant bg-light-surface-container-low text-light-on-surface font-body text-label-lg hover:bg-light-surface-container transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-lg">Reserve seat</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Track 3 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-category="arts" class="track-card h-full rounded-lg border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm">
+              <header class="flex flex-col gap-gutter-xs">
+                <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">Grades 6–9 · Wed 3:30 PM</span>
+                <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Visual Storytelling</h3>
+              </header>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Sketch storyboards, structure essays, and present weekly projects in small cohorts.
+              </p>
+            </div>
+            <footer class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+              <span class="font-mono text-mono-sm text-light-primary tabular-nums" data-design-text-token="mono-sm">7 seats left</span>
+              <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" onclick="reserveTrack(&#39;Visual Storytelling&#39;)" class="inline-flex items-center justify-center px-gutter-md py-gutter-sm rounded border border-light-outline-variant bg-light-surface-container-low text-light-on-surface font-body text-label-lg hover:bg-light-surface-container transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-lg">Reserve seat</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Track 4 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-category="stem" class="track-card h-full rounded-lg border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm">
+              <header class="flex flex-col gap-gutter-xs">
+                <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">Grades 4–7 · Fri 2:00 PM</span>
+                <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Hands-On Science Lab</h3>
+              </header>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Run guided kitchen-table experiments with household materials and a live lab coach.
+              </p>
+            </div>
+            <footer class="pt-gutter-sm border-t border-light-outline-variant flex items-center justify-between gap-gutter-sm">
+              <span class="font-mono text-mono-sm text-light-primary tabular-nums" data-design-text-token="mono-sm">5 seats left</span>
+              <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" onclick="reserveTrack(&#39;Hands-On Science Lab&#39;)" class="inline-flex items-center justify-center px-gutter-md py-gutter-sm rounded border border-light-outline-variant bg-light-surface-container-low text-light-on-surface font-body text-label-lg hover:bg-light-surface-container transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-lg">Reserve seat</span>
+              </button>
+            </footer>
+          </article>
+        </div>
+      </section>
+
+      <!-- 2-Step Home Setup Guide + Mentor Office Hours -->
+      <section id="setup" class="bg-light-surface-container-low border-t border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-page-margin py-section-lg grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-5">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrB1NlcnjK6uhpYpT8h5wz_e6g0MigG72zkJXB1XGlCIwYGFvvTWIrnID_PPfkuPNXmaD5IZTqJ7zeoO2i48GdBiScRxtqgMyQpV0ISU7LqNWTDw7Dra_kfYMjzx2aK2748cP0NHS971wisMSjSrmP7Yjlbb5_qiiY52gCTAHGWUhiIBzg76MyBE3uWXO63A6GBGUxrS-y8W_scE20VYKK8C--Gm5P0--LowzXWkkMT3dXLoiJVJzlIT" alt="Science mentor explaining a handwritten physics sketch on a tablet at a bright desk" class="w-full aspect-[4/3] object-cover rounded-lg border border-light-outline-variant" data-stitch-original-src="b5fd110dc305b5cc===../../images/mentor_workshop.jpg">
+          </div>
+
+          <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-xs">
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">
+                A calm 2-step home setup
+              </h2>
+              <p class="font-body text-body-md text-light-on-surface-variant max-w-prose" data-design-text-token="body-md">
+                Designed for families balancing independent home study with reliable live instruction.
+              </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
+              <!-- COMPONENT: card-elevated -->
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-lg border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg flex flex-col gap-gutter-sm">
+                <header class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">calendar_today</span>
+                  <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">1. Pick a 45-minute block</h3>
+                </header>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Choose a morning or after-school cohort that fits your family’s daily routine.
+                </p>
+              </article>
+
+              <!-- COMPONENT: card-elevated -->
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-lg border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg flex flex-col gap-gutter-sm">
+                <header class="flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">forum</span>
+                  <h3 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">2. Join live + office hours</h3>
+                </header>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Learn with a consistent mentor in groups of 6, plus 25-minute 1-on-1 check-ins when stuck.
+                </p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Compact Footer -->
+    <footer class="border-t border-light-outline-variant bg-light-surface">
+      <div class="max-w-7xl mx-auto px-page-margin py-gutter-xl flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Learn From HOME</span>
+          <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">· Live K–12 Workshops &amp; Mentor Office Hours</span>
+        </div>
+        <div class="flex flex-wrap items-center gap-gutter-lg">
+          <a href="#tracks" class="font-body text-label-sm text-light-on-surface-variant hover:text-light-primary">Tracks</a>
+          <a href="#rhythm" class="font-body text-label-sm text-light-on-surface-variant hover:text-light-primary">Weekly rhythm</a>
+          <a href="#setup" class="font-body text-label-sm text-light-on-surface-variant hover:text-light-primary">Home setup</a>
+          <span class="font-mono text-mono-sm text-light-on-surface-variant">© 2026</span>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var chips = document.querySelectorAll('.filter-chip');
+      var cards = document.querySelectorAll('.track-card');
+
+      chips.forEach(function (chip) {
+        chip.addEventListener('click', function () {
+          var selected = chip.getAttribute('data-filter');
+
+          chips.forEach(function (c) {
+            var isActive = c === chip;
+            c.setAttribute('aria-pressed', isActive ? 'true' : 'false');
+            if (isActive) {
+              c.className = 'filter-chip inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-body text-label-sm transition-colors duration-state-change ease-state-change';
+            } else {
+              c.className = 'filter-chip inline-flex items-center px-gutter-md py-gutter-xs rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-body text-label-sm hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change';
+            }
+          });
+
+          cards.forEach(function (card) {
+            var cat = card.getAttribute('data-category');
+            card.hidden = selected !== 'all' && cat !== selected;
+          });
+        });
+      });
+
+      window.reserveTrack = function (trackName) {
+        var banner = document.getElementById('reserve-banner');
+        var text = document.getElementById('reserve-banner-text');
+        if (banner && text) {
+          text.textContent = 'Free trial seat held for ' + trackName + '. Choose a time in your parent portal.';
+          banner.hidden = false;
+        }
+      };
+    })();
+  </script>
+
+
+</body></html>
