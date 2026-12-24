@@ -1,0 +1,270 @@
+<!DOCTYPE html><html lang="hi"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Feedback — Learn From Home</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#003B1B',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#14532D',
+        'light-on-primary-container': '#87C695',
+        'light-secondary': '#904D00',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFEDD5',
+        'light-on-secondary-container': '#663500',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-success': '#14532D',
+        'light-on-success': '#FFFFFF',
+        'light-success-container': '#DCFCE7',
+        'light-on-success-container': '#00391A',
+        'light-background': '#F6FAF7',
+        'light-on-background': '#181D1B',
+        'light-surface': '#F6FAF7',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F0F5F2',
+        'light-surface-container': '#EBEFEC',
+        'light-surface-container-high': '#E5E9E6',
+        'light-on-surface': '#181D1B',
+        'light-on-surface-variant': '#404941',
+        'light-outline': '#717970',
+        'light-outline-variant': '#C0C9BE',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+      },
+      fontFamily: {
+        'headline': ['"Manrope"', 'sans-serif'],
+        'title': ['"Manrope"', 'sans-serif'],
+        'body': ['"Noto Sans Devanagari"', 'sans-serif'],
+        'label': ['"Manrope"', 'sans-serif'],
+        'mono': ['"Reddit Mono"', 'monospace'],
+      },
+      fontSize: {
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Reddit+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface antialiased">
+  <div class="min-h-[884px] flex flex-col max-w-md mx-auto bg-light-surface" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Sticky Contextual Header -->
+    <header class="sticky top-0 z-20 bg-light-surface-container-lowest border-b border-light-outline-variant px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-md">
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Go back" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant transition-colors duration-state-change ease-state-change hover:bg-light-surface-container">
+          <span class="material-symbols-outlined">arrow_back</span>
+        </button>
+        <div class="flex flex-col">
+          <h1 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg" data-hi="फ़ीडबैक और सहायता" data-en="Feedback &amp; Support">फ़ीडबैक और सहायता</h1>
+          <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm" data-hi="Learn From Home • स्मार्ट लर्निंग" data-en="Learn From Home • Smart Learning">Learn From Home • स्मार्ट लर्निंग</span>
+        </div>
+      </div>
+      <button type="button" onclick="toggleLang()" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant font-label text-label-sm text-light-primary transition-colors duration-state-change ease-state-change hover:bg-light-surface-container">
+        <span class="material-symbols-outlined" aria-hidden="true">translate</span>
+        <span data-design-text-token="label-sm">HI / EN</span>
+      </button>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 p-gutter-lg flex flex-col gap-gutter-lg">
+
+      <form id="fb-form" onsubmit="handleFeedback(event)" class="flex flex-col gap-gutter-lg">
+
+        <!-- Rating Card -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-lg flex flex-col gap-gutter-md">
+          <header class="flex flex-col gap-gutter-xs">
+            <h2 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg" data-hi="आपका अनुभव कैसा रहा?" data-en="How was your experience?">आपका अनुभव कैसा रहा?</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md" data-hi="रेटिंग चुनें ताकि हम ऐप को और बेहतर बना सकें।" data-en="Tap a star rating to help us improve your learning app.">रेटिंग चुनें ताकि हम ऐप को और बेहतर बना सकें।</p>
+          </header>
+
+          <div class="flex items-center justify-between bg-light-surface-container-low rounded-lg p-gutter-md">
+            <div class="flex items-center gap-gutter-sm" id="star-row">
+              <button type="button" onclick="setRating(1)" aria-label="1 star" class="star-btn text-light-secondary transition-transform duration-state-change ease-state-change hover:scale-110">
+                <span class="material-symbols-outlined" style="font-size: 32px; font-variation-settings: &#39;FILL&#39; 1;">star</span>
+              </button>
+              <button type="button" onclick="setRating(2)" aria-label="2 stars" class="star-btn text-light-secondary transition-transform duration-state-change ease-state-change hover:scale-110">
+                <span class="material-symbols-outlined" style="font-size: 32px; font-variation-settings: &#39;FILL&#39; 1;">star</span>
+              </button>
+              <button type="button" onclick="setRating(3)" aria-label="3 stars" class="star-btn text-light-secondary transition-transform duration-state-change ease-state-change hover:scale-110">
+                <span class="material-symbols-outlined" style="font-size: 32px; font-variation-settings: &#39;FILL&#39; 1;">star</span>
+              </button>
+              <button type="button" onclick="setRating(4)" aria-label="4 stars" class="star-btn text-light-secondary transition-transform duration-state-change ease-state-change hover:scale-110">
+                <span class="material-symbols-outlined" style="font-size: 32px; font-variation-settings: &#39;FILL&#39; 1;">star</span>
+              </button>
+              <button type="button" onclick="setRating(5)" aria-label="5 stars" class="star-btn text-light-on-surface-variant transition-transform duration-state-change ease-state-change hover:scale-110">
+                <span class="material-symbols-outlined" style="font-size: 32px; font-variation-settings: &#39;FILL&#39; 0;">star</span>
+              </button>
+            </div>
+            <span id="rating-badge" class="bg-light-secondary-container text-light-on-secondary-container px-gutter-md py-gutter-xs rounded-full font-label text-label-sm" data-design-text-token="label-sm">4 / 5 • अच्छा</span>
+          </div>
+        </article>
+
+        <!-- Category & Details Card -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-lg flex flex-col gap-gutter-lg">
+          <!-- Topic Chips -->
+          <div class="flex flex-col gap-gutter-sm">
+            <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg" data-hi="विषय चुनें *" data-en="Choose Topic *">विषय चुनें *</span>
+            <div class="flex flex-wrap gap-gutter-sm" id="topic-list">
+              <button type="button" onclick="selectTopic(this, &#39;Live Class&#39;)" class="topic-chip rounded-full border border-light-primary bg-light-primary text-light-on-primary px-gutter-md py-gutter-xs font-label text-label-sm transition-colors duration-state-change ease-state-change" data-hi="लाइव क्लास" data-en="Live Class">लाइव क्लास</button>
+              <button type="button" onclick="selectTopic(this, &#39;MCQ Test&#39;)" class="topic-chip rounded-full border border-light-outline-variant bg-light-surface-container-low text-light-on-surface px-gutter-md py-gutter-xs font-label text-label-sm transition-colors duration-state-change ease-state-change" data-hi="MCQ टेस्ट" data-en="MCQ Test">MCQ टेस्ट</button>
+              <button type="button" onclick="selectTopic(this, &#39;AI Doubt&#39;)" class="topic-chip rounded-full border border-light-outline-variant bg-light-surface-container-low text-light-on-surface px-gutter-md py-gutter-xs font-label text-label-sm transition-colors duration-state-change ease-state-change" data-hi="AI समाधान" data-en="AI Doubt">AI समाधान</button>
+              <button type="button" onclick="selectTopic(this, &#39;Page / Link Issue&#39;)" class="topic-chip rounded-full border border-light-outline-variant bg-light-surface-container-low text-light-on-surface px-gutter-md py-gutter-xs font-label text-label-sm transition-colors duration-state-change ease-state-change" data-hi="पेज नहीं खुल रहा" data-en="Page Issue">पेज नहीं खुल रहा</button>
+              <button type="button" onclick="selectTopic(this, &#39;Suggestion&#39;)" class="topic-chip rounded-full border border-light-outline-variant bg-light-surface-container-low text-light-on-surface px-gutter-md py-gutter-xs font-label text-label-sm transition-colors duration-state-change ease-state-change" data-hi="नया सुझाव" data-en="Suggestion">नया सुझाव</button>
+            </div>
+          </div>
+
+          <!-- Feedback Message -->
+          <label class="flex flex-col gap-gutter-xs w-full">
+            <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg" data-hi="आपका संदेश *" data-en="Your Message *">आपका संदेश *</span>
+            <textarea id="fb-message" rows="4" required placeholder="बताएं कि किस क्लास, टेस्ट या पेज में सुधार चाहिए..." class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary"></textarea>
+          </label>
+
+          <!-- Optional Student Name / Contact -->
+          <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs w-full">
+            <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg" data-hi="आपका नाम या मोबाइल (वैकल्पिक)" data-en="Your Name or Mobile (Optional)">आपका नाम या मोबाइल (वैकल्पिक)</span>
+            <input id="fb-contact" type="text" placeholder="उदा. प्रिया यादव • कक्षा 10" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+          </label>
+        </article>
+
+        <!-- Submit Button -->
+        <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="submit" class="w-full inline-flex items-center justify-center gap-gutter-sm bg-light-primary text-light-on-primary font-label text-label-lg px-gutter-xl py-gutter-md rounded-md transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+          <span class="material-symbols-outlined" aria-hidden="true">send</span>
+          <span data-design-text-token="label-lg" data-hi="फ़ीडबैक भेजें" data-en="Submit Feedback">फ़ीडबैक भेजें</span>
+        </button>
+      </form>
+
+      <!-- Feedback Confirmation Card -->
+      <article id="fb-success" hidden data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-success-container border border-light-outline-variant rounded-xl p-gutter-lg flex flex-col gap-gutter-md">
+        <header class="flex items-center gap-gutter-md">
+          <span class="material-symbols-outlined text-light-on-success-container" style="font-size: 32px;" aria-hidden="true">mark_chat_read</span>
+          <div class="flex flex-col">
+            <h3 class="font-title text-title-lg text-light-on-success-container" data-design-text-token="title-lg" data-hi="फ़ीडबैक प्राप्त हुआ!" data-en="Feedback Received!">फ़ीडबैक प्राप्त हुआ!</h3>
+            <p class="font-mono text-mono-md text-light-on-success-container" data-design-text-token="mono-md">Ticket: FB-8421</p>
+          </div>
+        </header>
+        <p id="fb-summary" class="font-body text-body-md text-light-on-success-container" data-design-text-token="body-md"></p>
+        <footer class="flex items-center justify-end gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+          <button type="button" onclick="resetFeedback()" class="inline-flex items-center justify-center bg-light-primary text-light-on-primary font-label text-label-lg px-gutter-lg py-gutter-sm rounded-md">
+            <span data-design-text-token="label-lg" data-hi="एक और फ़ीडबैक लिखें" data-en="Send Another">एक और फ़ीडबैक लिखें</span>
+          </button>
+        </footer>
+      </article>
+
+    </main>
+  </div>
+
+  <script>
+    let currentLang = 'hi';
+    let currentRating = 4;
+    let currentTopic = 'Live Class';
+
+    const ratingLabels = {
+      hi: { 1: '1 / 5 • सुधार जरूरी', 2: '2 / 5 • ठीक-ठाक', 3: '3 / 5 • संतोषजनक', 4: '4 / 5 • अच्छा', 5: '5 / 5 • बहुत बढ़िया!' },
+      en: { 1: '1 / 5 • Needs Work', 2: '2 / 5 • Fair', 3: '3 / 5 • Good', 4: '4 / 5 • Very Good', 5: '5 / 5 • Excellent!' }
+    };
+
+    function toggleLang() {
+      currentLang = currentLang === 'hi' ? 'en' : 'hi';
+      document.documentElement.lang = currentLang;
+      document.querySelectorAll('[data-hi][data-en]').forEach(el => {
+        el.textContent = el.getAttribute('data-' + currentLang);
+      });
+      document.getElementById('rating-badge').textContent = ratingLabels[currentLang][currentRating];
+    }
+
+    function setRating(val) {
+      currentRating = val;
+      const btns = document.querySelectorAll('#star-row .star-btn');
+      btns.forEach((btn, idx) => {
+        const filled = idx < val;
+        btn.classList.toggle('text-light-secondary', filled);
+        btn.classList.toggle('text-light-on-surface-variant', !filled);
+        const icon = btn.querySelector('.material-symbols-outlined');
+        icon.style.fontVariationSettings = filled ? "'FILL' 1" : "'FILL' 0";
+      });
+      document.getElementById('rating-badge').textContent = ratingLabels[currentLang][val];
+    }
+
+    function selectTopic(btn, topic) {
+      currentTopic = topic;
+      document.querySelectorAll('.topic-chip').forEach(c => {
+        const active = c === btn;
+        c.classList.toggle('bg-light-primary', active);
+        c.classList.toggle('text-light-on-primary', active);
+        c.classList.toggle('border-light-primary', active);
+        c.classList.toggle('bg-light-surface-container-low', !active);
+        c.classList.toggle('text-light-on-surface', !active);
+        c.classList.toggle('border-light-outline-variant', !active);
+      });
+    }
+
+    function handleFeedback(e) {
+      e.preventDefault();
+      document.getElementById('fb-form').hidden = true;
+      document.getElementById('fb-success').hidden = false;
+      document.getElementById('fb-summary').textContent = currentLang === 'hi'
+        ? `आपकी ${currentRating}/5 रेटिंग और "${currentTopic}" पर फ़ीडबैक हमारी टीम तक पहुँच गया है। धन्यवाद!`
+        : `Your ${currentRating}/5 rating and feedback on "${currentTopic}" have been sent to our team. Thank you!`;
+    }
+
+    function resetFeedback() {
+      document.getElementById('fb-form').reset();
+      document.getElementById('fb-form').hidden = false;
+      document.getElementById('fb-success').hidden = true;
+    }
+  </script>
+
+
+</body></html>

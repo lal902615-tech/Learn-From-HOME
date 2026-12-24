@@ -1,0 +1,312 @@
+<!DOCTYPE html><html lang="hi"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Payment Gateway — Learn From Home</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#003B1B',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#14532D',
+        'light-on-primary-container': '#87C695',
+        'light-secondary': '#904D00',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFEDD5',
+        'light-on-secondary-container': '#663500',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-success': '#14532D',
+        'light-on-success': '#FFFFFF',
+        'light-success-container': '#DCFCE7',
+        'light-on-success-container': '#00391A',
+        'light-background': '#F6FAF7',
+        'light-on-background': '#181D1B',
+        'light-surface': '#F6FAF7',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F0F5F2',
+        'light-surface-container': '#EBEFEC',
+        'light-surface-container-high': '#E5E9E6',
+        'light-on-surface': '#181D1B',
+        'light-on-surface-variant': '#404941',
+        'light-outline': '#717970',
+        'light-outline-variant': '#C0C9BE',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+      },
+      fontFamily: {
+        'headline': ['"Manrope"', 'sans-serif'],
+        'title': ['"Manrope"', 'sans-serif'],
+        'body': ['"Noto Sans Devanagari"', 'sans-serif'],
+        'label': ['"Manrope"', 'sans-serif'],
+        'mono': ['"Reddit Mono"', 'monospace'],
+      },
+      fontSize: {
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Reddit+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface antialiased">
+  <div class="min-h-[884px] flex flex-col max-w-md mx-auto bg-light-surface" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Sticky Contextual Header -->
+    <header class="sticky top-0 z-20 bg-light-surface-container-lowest border-b border-light-outline-variant px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-md">
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Go back" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant transition-colors duration-state-change ease-state-change hover:bg-light-surface-container">
+          <span class="material-symbols-outlined">arrow_back</span>
+        </button>
+        <div class="flex flex-col">
+          <h1 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg" data-hi="सुरक्षित पेमेंट" data-en="Payment Gateway">सुरक्षित पेमेंट</h1>
+          <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm" data-hi="Learn From Home • Pro सदस्यता" data-en="Learn From Home • Pro Plan">Learn From Home • Pro सदस्यता</span>
+        </div>
+      </div>
+      <button type="button" onclick="toggleLang()" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant font-label text-label-sm text-light-primary transition-colors duration-state-change ease-state-change hover:bg-light-surface-container">
+        <span class="material-symbols-outlined" aria-hidden="true">translate</span>
+        <span data-design-text-token="label-sm">HI / EN</span>
+      </button>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 p-gutter-lg flex flex-col gap-gutter-lg">
+
+      <!-- Order Summary Card -->
+      <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-lg flex flex-col gap-gutter-md">
+        <header class="flex items-start justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="self-start bg-light-secondary-container text-light-on-secondary-container px-gutter-sm py-gutter-xs rounded-full font-label text-label-sm" data-design-text-token="label-sm">PRO • 1 YEAR</span>
+            <h2 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg" data-hi="Learn From Home Pro प्लान" data-en="Learn From Home Pro Plan">Learn From Home Pro प्लान</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md" data-hi="कक्षा 9–12 सभी कोर्स, PDF नोट्स और 24×7 AI समाधान" data-en="All Class 9–12 courses, PDF notes &amp; 24×7 AI doubt support">कक्षा 9–12 सभी कोर्स, PDF नोट्स और 24×7 AI समाधान</p>
+          </div>
+          <span class="material-symbols-outlined text-light-secondary shrink-0" style="font-size: 28px;" aria-hidden="true">workspace_premium</span>
+        </header>
+
+        <div class="border-t border-light-outline-variant pt-gutter-md flex flex-col gap-gutter-xs">
+          <div class="flex items-center justify-between font-body text-body-md text-light-on-surface-variant">
+            <span data-hi="वार्षिक सदस्यता शुल्क" data-en="Annual Subscription">वार्षिक सदस्यता शुल्क</span>
+            <span class="font-mono text-mono-md tabular-nums">₹499.00</span>
+          </div>
+          <div class="flex items-center justify-between font-body text-body-md text-light-on-surface-variant">
+            <span data-hi="प्लेटफ़ॉर्म व प्रोसेसिंग शुल्क" data-en="Platform Fee">प्लेटफ़ॉर्म व प्रोसेसिंग शुल्क</span>
+            <span class="font-mono text-mono-md text-light-primary tabular-nums">₹0.00</span>
+          </div>
+          <div class="flex items-center justify-between pt-gutter-xs border-t border-light-outline-variant">
+            <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md" data-hi="कुल देय राशि" data-en="Total Payable">कुल देय राशि</span>
+            <span class="font-headline text-headline-md text-light-primary tabular-nums" data-design-text-token="headline-md">₹499</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- Payment Form -->
+      <form id="pay-form" onsubmit="handlePayment(event)" class="flex flex-col gap-gutter-lg">
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-lg flex flex-col gap-gutter-lg">
+          <!-- Method Tabs -->
+          <div class="flex flex-col gap-gutter-sm">
+            <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg" data-hi="भुगतान का तरीका चुनें" data-en="Choose Payment Method">भुगतान का तरीका चुनें</span>
+            <div class="grid grid-cols-3 gap-gutter-sm" role="tablist">
+              <button type="button" role="tab" aria-selected="true" onclick="switchMethod(&#39;upi&#39;, this)" class="pay-tab rounded-md border border-light-primary bg-light-primary px-gutter-sm py-gutter-sm font-label text-label-sm text-light-on-primary transition-colors duration-state-change ease-state-change" data-hi="UPI / QR" data-en="UPI / QR">UPI / QR</button>
+              <button type="button" role="tab" aria-selected="false" onclick="switchMethod(&#39;card&#39;, this)" class="pay-tab rounded-md border border-light-outline-variant bg-light-surface-container-low px-gutter-sm py-gutter-sm font-label text-label-sm text-light-on-surface transition-colors duration-state-change ease-state-change" data-hi="डेबिट/क्रेडिट कार्ड" data-en="Card">डेबिट/क्रेडिट कार्ड</button>
+              <button type="button" role="tab" aria-selected="false" onclick="switchMethod(&#39;netbanking&#39;, this)" class="pay-tab rounded-md border border-light-outline-variant bg-light-surface-container-low px-gutter-sm py-gutter-sm font-label text-label-sm text-light-on-surface transition-colors duration-state-change ease-state-change" data-hi="नेट बैंकिंग" data-en="Net Banking">नेट बैंकिंग</button>
+            </div>
+          </div>
+
+          <!-- UPI Panel -->
+          <div id="panel-upi" class="flex flex-col gap-gutter-md">
+            <div class="grid grid-cols-4 gap-gutter-sm">
+              <button type="button" onclick="selectUpiApp(this, &#39;Google Pay&#39;)" class="upi-app rounded-md border border-light-primary bg-light-success-container text-light-on-success-container py-gutter-sm px-gutter-xs font-label text-label-sm text-center">GPay</button>
+              <button type="button" onclick="selectUpiApp(this, &#39;PhonePe&#39;)" class="upi-app rounded-md border border-light-outline-variant bg-light-surface-container-low text-light-on-surface py-gutter-sm px-gutter-xs font-label text-label-sm text-center">PhonePe</button>
+              <button type="button" onclick="selectUpiApp(this, &#39;Paytm&#39;)" class="upi-app rounded-md border border-light-outline-variant bg-light-surface-container-low text-light-on-surface py-gutter-sm px-gutter-xs font-label text-label-sm text-center">Paytm</button>
+              <button type="button" onclick="selectUpiApp(this, &#39;BHIM UPI&#39;)" class="upi-app rounded-md border border-light-outline-variant bg-light-surface-container-low text-light-on-surface py-gutter-sm px-gutter-xs font-label text-label-sm text-center">BHIM</button>
+            </div>
+
+            <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-gutter-xs w-full">
+              <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg" data-hi="UPI ID दर्ज करें" data-en="Enter UPI ID">UPI ID दर्ज करें</span>
+              <span class="relative flex items-center">
+                <span class="material-symbols-outlined absolute left-3 text-light-on-surface-variant" aria-hidden="true">qr_code_2</span>
+                <input id="upi-id" type="text" value="student@okicici" placeholder="yourname@upi" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest pl-10 pr-gutter-md py-gutter-sm font-mono text-mono-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              </span>
+              <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md" data-hi="भुगतान बटन दबाते ही आपके UPI ऐप पर रिक्वेस्ट आएगी" data-en="You will receive a collect request on your selected UPI app">भुगतान बटन दबाते ही आपके UPI ऐप पर रिक्वेस्ट आएगी</span>
+            </label>
+          </div>
+
+          <!-- Card Panel -->
+          <div id="panel-card" hidden class="flex flex-col gap-gutter-md">
+            <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-gutter-xs w-full">
+              <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg" data-hi="कार्ड नंबर" data-en="Card Number">कार्ड नंबर</span>
+              <span class="relative flex items-center">
+                <span class="material-symbols-outlined absolute left-3 text-light-on-surface-variant" aria-hidden="true">credit_card</span>
+                <input id="card-num" type="text" inputmode="numeric" maxlength="19" placeholder="4532 8910 2345 6789" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest pl-10 pr-gutter-md py-gutter-sm font-mono text-mono-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              </span>
+            </label>
+
+            <div class="grid grid-cols-2 gap-gutter-md">
+              <label class="flex flex-col gap-gutter-xs w-full">
+                <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg" data-hi="समाप्ति (MM/YY)" data-en="Expiry (MM/YY)">समाप्ति (MM/YY)</span>
+                <input type="text" maxlength="5" placeholder="08/29" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm font-mono text-mono-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              </label>
+              <label class="flex flex-col gap-gutter-xs w-full">
+                <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">CVV</span>
+                <input type="password" maxlength="3" inputmode="numeric" placeholder="•••" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm font-mono text-mono-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              </label>
+            </div>
+          </div>
+
+          <!-- Net Banking Panel -->
+          <div id="panel-netbanking" hidden class="flex flex-col gap-gutter-md">
+            <label class="flex flex-col gap-gutter-xs w-full">
+              <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg" data-hi="अपना बैंक चुनें" data-en="Select Your Bank">अपना बैंक चुनें</span>
+              <select id="bank-select" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                <option value="SBI">State Bank of India (SBI)</option>
+                <option value="HDFC">HDFC Bank</option>
+                <option value="ICICI">ICICI Bank</option>
+                <option value="AXIS">Axis Bank</option>
+                <option value="PNB">Punjab National Bank (PNB)</option>
+              </select>
+            </label>
+          </div>
+        </article>
+
+        <!-- Trust Signal -->
+        <div class="flex items-center justify-center gap-gutter-xs text-light-on-surface-variant">
+          <span class="material-symbols-outlined text-light-primary" aria-hidden="true">verified_user</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm" data-hi="256-bit SSL सुरक्षित भुगतान • तुरंत Pro एक्टिवेशन" data-en="256-bit SSL Secured • Instant Pro Activation">256-bit SSL सुरक्षित भुगतान • तुरंत Pro एक्टिवेशन</span>
+        </div>
+
+        <!-- Primary Pay Button -->
+        <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="submit" class="w-full inline-flex items-center justify-center gap-gutter-sm bg-light-primary text-light-on-primary font-label text-label-lg px-gutter-xl py-gutter-md rounded-md transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+          <span class="material-symbols-outlined" aria-hidden="true">lock</span>
+          <span data-design-text-token="label-lg" data-hi="₹499 अभी भुगतान करें" data-en="Pay ₹499 Now">₹499 अभी भुगतान करें</span>
+        </button>
+      </form>
+
+      <!-- Payment Success Card -->
+      <article id="pay-success" hidden data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-success-container border border-light-outline-variant rounded-xl p-gutter-lg flex flex-col gap-gutter-md">
+        <header class="flex items-center gap-gutter-md">
+          <span class="material-symbols-outlined text-light-on-success-container" style="font-size: 32px;" aria-hidden="true">check_circle</span>
+          <div class="flex flex-col">
+            <h3 class="font-title text-title-lg text-light-on-success-container" data-design-text-token="title-lg" data-hi="भुगतान सफल! Pro अनलॉक हो गया" data-en="Payment Successful! Pro Unlocked">भुगतान सफल! Pro अनलॉक हो गया</h3>
+            <p class="font-mono text-mono-md text-light-on-success-container" data-design-text-token="mono-md">TXN-LFH-904821 • ₹499</p>
+          </div>
+        </header>
+        <p id="pay-summary" class="font-body text-body-md text-light-on-success-container" data-design-text-token="body-md"></p>
+        <footer class="flex items-center justify-end gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+          <button type="button" onclick="resetPayment()" class="inline-flex items-center justify-center bg-light-primary text-light-on-primary font-label text-label-lg px-gutter-lg py-gutter-sm rounded-md">
+            <span data-design-text-token="label-lg" data-hi="कोर्स देखें" data-en="Explore Pro Courses">कोर्स देखें</span>
+          </button>
+        </footer>
+      </article>
+
+    </main>
+  </div>
+
+  <script>
+    let currentLang = 'hi';
+    let currentMethod = 'upi';
+    let selectedUpi = 'Google Pay';
+
+    function toggleLang() {
+      currentLang = currentLang === 'hi' ? 'en' : 'hi';
+      document.documentElement.lang = currentLang;
+      document.querySelectorAll('[data-hi][data-en]').forEach(el => {
+        el.textContent = el.getAttribute('data-' + currentLang);
+      });
+    }
+
+    function switchMethod(method, btn) {
+      currentMethod = method;
+      document.querySelectorAll('.pay-tab').forEach(tab => {
+        const active = tab === btn;
+        tab.setAttribute('aria-selected', active ? 'true' : 'false');
+        tab.classList.toggle('bg-light-primary', active);
+        tab.classList.toggle('text-light-on-primary', active);
+        tab.classList.toggle('border-light-primary', active);
+        tab.classList.toggle('bg-light-surface-container-low', !active);
+        tab.classList.toggle('text-light-on-surface', !active);
+        tab.classList.toggle('border-light-outline-variant', !active);
+      });
+      document.getElementById('panel-upi').hidden = method !== 'upi';
+      document.getElementById('panel-card').hidden = method !== 'card';
+      document.getElementById('panel-netbanking').hidden = method !== 'netbanking';
+    }
+
+    function selectUpiApp(btn, app) {
+      selectedUpi = app;
+      document.querySelectorAll('.upi-app').forEach(b => {
+        const active = b === btn;
+        b.classList.toggle('bg-light-success-container', active);
+        b.classList.toggle('text-light-on-success-container', active);
+        b.classList.toggle('border-light-primary', active);
+        b.classList.toggle('bg-light-surface-container-low', !active);
+        b.classList.toggle('text-light-on-surface', !active);
+        b.classList.toggle('border-light-outline-variant', !active);
+      });
+    }
+
+    function handlePayment(e) {
+      e.preventDefault();
+      document.getElementById('pay-form').hidden = true;
+      document.getElementById('pay-success').hidden = false;
+      const via = currentMethod === 'upi' ? selectedUpi : currentMethod === 'card' ? 'Card' : document.getElementById('bank-select').value;
+      document.getElementById('pay-summary').textContent = currentLang === 'hi'
+        ? `${via} के माध्यम से ₹499 का भुगतान पूरा हुआ। कक्षा 9–12 के सभी Pro कोर्स और PDF नोट्स अब अनलॉक हैं।`
+        : `Paid ₹499 via ${via}. All Class 9–12 Pro courses and PDF notes are now unlocked.`;
+    }
+
+    function resetPayment() {
+      document.getElementById('pay-form').hidden = false;
+      document.getElementById('pay-success').hidden = true;
+    }
+  </script>
+
+
+</body></html>

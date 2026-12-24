@@ -1,0 +1,437 @@
+<!DOCTYPE html><html lang="hi"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Course Catalog — Learn From Home</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#003B1B',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#14532D',
+        'light-on-primary-container': '#87C695',
+        'light-secondary': '#904D00',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFEDD5',
+        'light-on-secondary-container': '#663500',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-success': '#14532D',
+        'light-on-success': '#FFFFFF',
+        'light-success-container': '#DCFCE7',
+        'light-on-success-container': '#00391A',
+        'light-background': '#F6FAF7',
+        'light-on-background': '#181D1B',
+        'light-surface': '#F6FAF7',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F0F5F2',
+        'light-surface-container': '#EBEFEC',
+        'light-surface-container-high': '#E5E9E6',
+        'light-on-surface': '#181D1B',
+        'light-on-surface-variant': '#404941',
+        'light-outline': '#717970',
+        'light-outline-variant': '#C0C9BE',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+      },
+      fontFamily: {
+        'headline': ['"Manrope"', 'sans-serif'],
+        'title': ['"Manrope"', 'sans-serif'],
+        'body': ['"Noto Sans Devanagari"', 'sans-serif'],
+        'label': ['"Manrope"', 'sans-serif'],
+        'mono': ['"Reddit Mono"', 'monospace'],
+      },
+      fontSize: {
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Reddit+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface antialiased">
+  <div class="min-h-[884px] flex flex-col max-w-md mx-auto bg-light-surface" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Sticky Contextual Header -->
+    <header class="sticky top-0 z-20 bg-light-surface-container-lowest border-b border-light-outline-variant px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-md">
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Go back" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant transition-colors duration-state-change ease-state-change hover:bg-light-surface-container">
+          <span class="material-symbols-outlined">arrow_back</span>
+        </button>
+        <div class="flex flex-col">
+          <h1 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg" data-hi="कोर्स कैटलॉग" data-en="Course Catalog">कोर्स कैटलॉग</h1>
+          <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm" data-hi="कक्षा 9 से 12 • NCERT और बोर्ड" data-en="Class 9 to 12 • NCERT &amp; Board">कक्षा 9 से 12 • NCERT और बोर्ड</span>
+        </div>
+      </div>
+      <button type="button" onclick="toggleLang()" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant font-label text-label-sm text-light-primary transition-colors duration-state-change ease-state-change hover:bg-light-surface-container">
+        <span class="material-symbols-outlined" aria-hidden="true">translate</span>
+        <span data-design-text-token="label-sm">HI / EN</span>
+      </button>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 p-gutter-lg flex flex-col gap-gutter-lg">
+
+      <!-- Search Bar -->
+      <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="search" class="flex flex-col gap-gutter-xs w-full">
+        <span class="sr-only" data-hi="विषय या अध्याय खोजें" data-en="Search subject or chapter">विषय या अध्याय खोजें</span>
+        <span class="relative flex items-center">
+          <span class="material-symbols-outlined absolute left-3 text-light-on-surface-variant" aria-hidden="true">search</span>
+          <input id="course-search" type="search" oninput="filterCourses()" placeholder="विषय या अध्याय खोजें (जैसे गणित, विज्ञान)..." class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest pl-10 pr-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+        </span>
+      </label>
+
+      <!-- Class 9, 10, 11, 12 Tabs -->
+      <section class="flex flex-col gap-gutter-sm">
+        <div class="grid grid-cols-4 gap-gutter-sm" role="tablist" aria-label="Select Class">
+          <button type="button" role="tab" aria-selected="false" onclick="selectClassTab(&#39;9&#39;, this)" class="cls-tab rounded-md border border-light-outline-variant bg-light-surface-container-low px-gutter-sm py-gutter-sm font-label text-label-lg text-light-on-surface transition-colors duration-state-change ease-state-change" data-hi="कक्षा 9" data-en="Class 9">कक्षा 9</button>
+          <button type="button" role="tab" aria-selected="true" onclick="selectClassTab(&#39;10&#39;, this)" class="cls-tab rounded-md border border-light-primary bg-light-primary px-gutter-sm py-gutter-sm font-label text-label-lg text-light-on-primary transition-colors duration-state-change ease-state-change" data-hi="कक्षा 10" data-en="Class 10">कक्षा 10</button>
+          <button type="button" role="tab" aria-selected="false" onclick="selectClassTab(&#39;11&#39;, this)" class="cls-tab rounded-md border border-light-outline-variant bg-light-surface-container-low px-gutter-sm py-gutter-sm font-label text-label-lg text-light-on-surface transition-colors duration-state-change ease-state-change" data-hi="कक्षा 11" data-en="Class 11">कक्षा 11</button>
+          <button type="button" role="tab" aria-selected="false" onclick="selectClassTab(&#39;12&#39;, this)" class="cls-tab rounded-md border border-light-outline-variant bg-light-surface-container-low px-gutter-sm py-gutter-sm font-label text-label-lg text-light-on-surface transition-colors duration-state-change ease-state-change" data-hi="कक्षा 12" data-en="Class 12">कक्षा 12</button>
+        </div>
+
+        <div class="flex items-center justify-between px-gutter-xs">
+          <h2 id="class-heading" class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">कक्षा 10 के कोर्स</h2>
+          <span id="course-count" class="font-mono text-mono-md text-light-on-surface-variant tabular-nums" data-design-text-token="mono-md">3 Courses</span>
+        </div>
+      </section>
+
+      <!-- Course List -->
+      <section id="course-list" class="flex flex-col gap-gutter-md">
+
+        <!-- Class 9 Courses -->
+        <article data-class="9" data-search="विज्ञान हमारे आस-पास के पदार्थ गति गुरुत्वाकर्षण science" hidden data-component-id="card-action" data-component-type="card" data-component-variant="action" class="course-card bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-lg flex flex-col gap-gutter-md">
+          <header class="flex items-start justify-between gap-gutter-sm">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="self-start bg-light-success-container text-light-on-success-container px-gutter-sm py-gutter-xs rounded-full font-label text-label-sm" data-design-text-token="label-sm">FREE</span>
+              <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg" data-hi="कक्षा 9 विज्ञान — पदार्थ, गति और बल" data-en="Class 9 Science — Matter, Motion &amp; Force">कक्षा 9 विज्ञान — पदार्थ, गति और बल</h3>
+            </div>
+            <span class="material-symbols-outlined text-light-primary shrink-0" aria-hidden="true">science</span>
+          </header>
+          <p class="font-body text-body-md text-light-on-surface-variant tabular-nums" data-design-text-token="body-md" data-hi="15 अध्याय • 7 घंटे 10 मिनट • प्रो. आर. के. शर्मा" data-en="15 Chapters • 7h 10m • Prof. R. K. Sharma">15 अध्याय • 7 घंटे 10 मिनट • प्रो. आर. के. शर्मा</p>
+          <footer class="flex items-center justify-between gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm" data-hi="हिंदी + नोट्स" data-en="Hindi + Notes">हिंदी + नोट्स</span>
+            <a href="../live-lecture/LiveLecture.html" class="inline-flex items-center gap-gutter-xs bg-light-primary text-light-on-primary font-label text-label-lg px-gutter-lg py-gutter-sm rounded-md">
+              <span class="material-symbols-outlined" aria-hidden="true">play_arrow</span>
+              <span data-design-text-token="label-lg" data-hi="पढ़ना शुरू करें" data-en="Start Learning">पढ़ना शुरू करें</span>
+            </a>
+          </footer>
+        </article>
+
+        <article data-class="9" data-search="गणित संख्या पद्धति बहुपद रेखाएँ और कोण math" hidden data-component-id="card-action" data-component-type="card" data-component-variant="action" class="course-card bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-lg flex flex-col gap-gutter-md">
+          <header class="flex items-start justify-between gap-gutter-sm">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="self-start bg-light-success-container text-light-on-success-container px-gutter-sm py-gutter-xs rounded-full font-label text-label-sm" data-design-text-token="label-sm">FREE</span>
+              <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg" data-hi="कक्षा 9 गणित — संख्या पद्धति व ज्यामिति" data-en="Class 9 Maths — Number System &amp; Geometry">कक्षा 9 गणित — संख्या पद्धति व ज्यामिति</h3>
+            </div>
+            <span class="material-symbols-outlined text-light-primary shrink-0" aria-hidden="true">calculate</span>
+          </header>
+          <p class="font-body text-body-md text-light-on-surface-variant tabular-nums" data-design-text-token="body-md" data-hi="12 अध्याय • 6 घंटे 45 मिनट • श्री अमित वर्मा" data-en="12 Chapters • 6h 45m • Mr. Amit Verma">12 अध्याय • 6 घंटे 45 मिनट • श्री अमित वर्मा</p>
+          <footer class="flex items-center justify-between gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm" data-hi="MCQ प्रैक्टिस सहित" data-en="Includes MCQ Practice">MCQ प्रैक्टिस सहित</span>
+            <a href="../live-lecture/LiveLecture.html" class="inline-flex items-center gap-gutter-xs bg-light-primary text-light-on-primary font-label text-label-lg px-gutter-lg py-gutter-sm rounded-md">
+              <span class="material-symbols-outlined" aria-hidden="true">play_arrow</span>
+              <span data-design-text-token="label-lg" data-hi="पढ़ना शुरू करें" data-en="Start Learning">पढ़ना शुरू करें</span>
+            </a>
+          </footer>
+        </article>
+
+        <article data-class="9" data-search="अंग्रेजी ग्रामर इंग्लिश english grammar" hidden data-component-id="card-action" data-component-type="card" data-component-variant="action" class="course-card bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-lg flex flex-col gap-gutter-md">
+          <header class="flex items-start justify-between gap-gutter-sm">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="self-start bg-light-secondary-container text-light-on-secondary-container px-gutter-sm py-gutter-xs rounded-full font-label text-label-sm" data-design-text-token="label-sm">PRO</span>
+              <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg" data-hi="कक्षा 9 अंग्रेज़ी — Grammar व Beehive" data-en="Class 9 English — Grammar &amp; Beehive">कक्षा 9 अंग्रेज़ी — Grammar व Beehive</h3>
+            </div>
+            <span class="material-symbols-outlined text-light-secondary shrink-0" aria-hidden="true">menu_book</span>
+          </header>
+          <p class="font-body text-body-md text-light-on-surface-variant tabular-nums" data-design-text-token="body-md" data-hi="11 अध्याय • 5 घंटे 15 मिनट • डॉ. नेहा सिंह" data-en="11 Chapters • 5h 15m • Dr. Neha Singh">11 अध्याय • 5 घंटे 15 मिनट • डॉ. नेहा सिंह</p>
+          <footer class="flex items-center justify-between gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm" data-hi="PDF नोट्स सहित" data-en="Includes PDF Notes">PDF नोट्स सहित</span>
+            <a href="../payment-gateway/PaymentGateway.html" class="inline-flex items-center gap-gutter-xs bg-light-secondary-container text-light-on-secondary-container font-label text-label-lg px-gutter-lg py-gutter-sm rounded-md">
+              <span class="material-symbols-outlined" aria-hidden="true">lock_open</span>
+              <span data-design-text-token="label-lg" data-hi="Pro अनलॉक करें" data-en="Unlock Pro">Pro अनलॉक करें</span>
+            </a>
+          </footer>
+        </article>
+
+        <!-- Class 10 Courses (Default Active) -->
+        <article data-class="10" data-search="विज्ञान प्रकाश का परावर्तन विद्युत रासायनिक अभिक्रियाएँ science" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="course-card bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-lg flex flex-col gap-gutter-md">
+          <header class="flex items-start justify-between gap-gutter-sm">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="self-start bg-light-success-container text-light-on-success-container px-gutter-sm py-gutter-xs rounded-full font-label text-label-sm" data-design-text-token="label-sm">FREE</span>
+              <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg" data-hi="कक्षा 10 विज्ञान — प्रकाश, विद्युत व रसायन" data-en="Class 10 Science — Light, Electricity &amp; Reactions">कक्षा 10 विज्ञान — प्रकाश, विद्युत व रसायन</h3>
+            </div>
+            <span class="material-symbols-outlined text-light-primary shrink-0" aria-hidden="true">science</span>
+          </header>
+          <p class="font-body text-body-md text-light-on-surface-variant tabular-nums" data-design-text-token="body-md" data-hi="16 अध्याय • 8 घंटे 30 मिनट • प्रो. आर. के. शर्मा" data-en="16 Chapters • 8h 30m • Prof. R. K. Sharma">16 अध्याय • 8 घंटे 30 मिनट • प्रो. आर. के. शर्मा</p>
+          <footer class="flex items-center justify-between gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm" data-hi="बोर्ड परीक्षा स्पेशल" data-en="Board Exam Special">बोर्ड परीक्षा स्पेशल</span>
+            <a href="../live-lecture/LiveLecture.html" class="inline-flex items-center gap-gutter-xs bg-light-primary text-light-on-primary font-label text-label-lg px-gutter-lg py-gutter-sm rounded-md">
+              <span class="material-symbols-outlined" aria-hidden="true">play_arrow</span>
+              <span data-design-text-token="label-lg" data-hi="पढ़ना शुरू करें" data-en="Start Learning">पढ़ना शुरू करें</span>
+            </a>
+          </footer>
+        </article>
+
+        <article data-class="10" data-search="गणित त्रिकोणमिति द्विघात समीकरण वृत्त math" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="course-card bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-lg flex flex-col gap-gutter-md">
+          <header class="flex items-start justify-between gap-gutter-sm">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="self-start bg-light-success-container text-light-on-success-container px-gutter-sm py-gutter-xs rounded-full font-label text-label-sm" data-design-text-token="label-sm">FREE</span>
+              <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg" data-hi="कक्षा 10 गणित — त्रिकोणमिति व निर्देशांक" data-en="Class 10 Maths — Trigonometry &amp; Coordinate">कक्षा 10 गणित — त्रिकोणमिति व निर्देशांक</h3>
+            </div>
+            <span class="material-symbols-outlined text-light-primary shrink-0" aria-hidden="true">calculate</span>
+          </header>
+          <p class="font-body text-body-md text-light-on-surface-variant tabular-nums" data-design-text-token="body-md" data-hi="14 अध्याय • 7 घंटे 50 मिनट • श्री अमित वर्मा" data-en="14 Chapters • 7h 50m • Mr. Amit Verma">14 अध्याय • 7 घंटे 50 मिनट • श्री अमित वर्मा</p>
+          <footer class="flex items-center justify-between gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm" data-hi="मॉडल पेपर हल" data-en="Model Paper Solutions">मॉडल पेपर हल</span>
+            <a href="../live-lecture/LiveLecture.html" class="inline-flex items-center gap-gutter-xs bg-light-primary text-light-on-primary font-label text-label-lg px-gutter-lg py-gutter-sm rounded-md">
+              <span class="material-symbols-outlined" aria-hidden="true">play_arrow</span>
+              <span data-design-text-token="label-lg" data-hi="पढ़ना शुरू करें" data-en="Start Learning">पढ़ना शुरू करें</span>
+            </a>
+          </footer>
+        </article>
+
+        <article data-class="10" data-search="सामाजिक विज्ञान इतिहास भूगोल social science" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="course-card bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-lg flex flex-col gap-gutter-md">
+          <header class="flex items-start justify-between gap-gutter-sm">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="self-start bg-light-secondary-container text-light-on-secondary-container px-gutter-sm py-gutter-xs rounded-full font-label text-label-sm" data-design-text-token="label-sm">PRO</span>
+              <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg" data-hi="कक्षा 10 सामाजिक विज्ञान — इतिहास व भूगोल" data-en="Class 10 Social Science — History &amp; Geography">कक्षा 10 सामाजिक विज्ञान — इतिहास व भूगोल</h3>
+            </div>
+            <span class="material-symbols-outlined text-light-secondary shrink-0" aria-hidden="true">public</span>
+          </header>
+          <p class="font-body text-body-md text-light-on-surface-variant tabular-nums" data-design-text-token="body-md" data-hi="18 अध्याय • 6 घंटे 15 मिनट • डॉ. मीनाक्षी गुप्ता" data-en="18 Chapters • 6h 15m • Dr. Meenakshi Gupta">18 अध्याय • 6 घंटे 15 मिनट • डॉ. मीनाक्षी गुप्ता</p>
+          <footer class="flex items-center justify-between gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm" data-hi="मानचित्र अभ्यास" data-en="Map Practice Included">मानचित्र अभ्यास</span>
+            <a href="../payment-gateway/PaymentGateway.html" class="inline-flex items-center gap-gutter-xs bg-light-secondary-container text-light-on-secondary-container font-label text-label-lg px-gutter-lg py-gutter-sm rounded-md">
+              <span class="material-symbols-outlined" aria-hidden="true">lock_open</span>
+              <span data-design-text-token="label-lg" data-hi="Pro अनलॉक करें" data-en="Unlock Pro">Pro अनलॉक करें</span>
+            </a>
+          </footer>
+        </article>
+
+        <!-- Class 11 Courses -->
+        <article data-class="11" data-search="भौतिक विज्ञान गति के नियम कार्य ऊर्जा physics" hidden data-component-id="card-action" data-component-type="card" data-component-variant="action" class="course-card bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-lg flex flex-col gap-gutter-md">
+          <header class="flex items-start justify-between gap-gutter-sm">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="self-start bg-light-success-container text-light-on-success-container px-gutter-sm py-gutter-xs rounded-full font-label text-label-sm" data-design-text-token="label-sm">FREE</span>
+              <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg" data-hi="कक्षा 11 भौतिक विज्ञान — गति, बल व ऊष्मागतिकी" data-en="Class 11 Physics — Laws of Motion &amp; Thermodynamics">कक्षा 11 भौतिक विज्ञान — गति, बल व ऊष्मागतिकी</h3>
+            </div>
+            <span class="material-symbols-outlined text-light-primary shrink-0" aria-hidden="true">bolt</span>
+          </header>
+          <p class="font-body text-body-md text-light-on-surface-variant tabular-nums" data-design-text-token="body-md" data-hi="15 अध्याय • 9 घंटे 40 मिनट • प्रो. आर. के. शर्मा" data-en="15 Chapters • 9h 40m • Prof. R. K. Sharma">15 अध्याय • 9 घंटे 40 मिनट • प्रो. आर. के. शर्मा</p>
+          <footer class="flex items-center justify-between gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm" data-hi="न्यूमेरिकल हल सहित" data-en="Solved Numericals">न्यूमेरिकल हल सहित</span>
+            <a href="../live-lecture/LiveLecture.html" class="inline-flex items-center gap-gutter-xs bg-light-primary text-light-on-primary font-label text-label-lg px-gutter-lg py-gutter-sm rounded-md">
+              <span class="material-symbols-outlined" aria-hidden="true">play_arrow</span>
+              <span data-design-text-token="label-lg" data-hi="पढ़ना शुरू करें" data-en="Start Learning">पढ़ना शुरू करें</span>
+            </a>
+          </footer>
+        </article>
+
+        <article data-class="11" data-search="रसायन विज्ञान परमाणु संरचना रासायनिक आबंधन chemistry" hidden data-component-id="card-action" data-component-type="card" data-component-variant="action" class="course-card bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-lg flex flex-col gap-gutter-md">
+          <header class="flex items-start justify-between gap-gutter-sm">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="self-start bg-light-secondary-container text-light-on-secondary-container px-gutter-sm py-gutter-xs rounded-full font-label text-label-sm" data-design-text-token="label-sm">PRO</span>
+              <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg" data-hi="कक्षा 11 रसायन विज्ञान — परमाणु संरचना व आबंधन" data-en="Class 11 Chemistry — Atomic Structure &amp; Bonding">कक्षा 11 रसायन विज्ञान — परमाणु संरचना व आबंधन</h3>
+            </div>
+            <span class="material-symbols-outlined text-light-secondary shrink-0" aria-hidden="true">biotech</span>
+          </header>
+          <p class="font-body text-body-md text-light-on-surface-variant tabular-nums" data-design-text-token="body-md" data-hi="14 अध्याय • 8 घंटे 20 मिनट • डॉ. संजय मिश्रा" data-en="14 Chapters • 8h 20m • Dr. Sanjay Mishra">14 अध्याय • 8 घंटे 20 मिनट • डॉ. संजय मिश्रा</p>
+          <footer class="flex items-center justify-between gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm" data-hi="JEE / NEET आधार" data-en="JEE / NEET Foundation">JEE / NEET आधार</span>
+            <a href="../payment-gateway/PaymentGateway.html" class="inline-flex items-center gap-gutter-xs bg-light-secondary-container text-light-on-secondary-container font-label text-label-lg px-gutter-lg py-gutter-sm rounded-md">
+              <span class="material-symbols-outlined" aria-hidden="true">lock_open</span>
+              <span data-design-text-token="label-lg" data-hi="Pro अनलॉक करें" data-en="Unlock Pro">Pro अनलॉक करें</span>
+            </a>
+          </footer>
+        </article>
+
+        <article data-class="11" data-search="गणित समुच्चय क्रमचय संचय शंकु परिच्छेद math" hidden data-component-id="card-action" data-component-type="card" data-component-variant="action" class="course-card bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-lg flex flex-col gap-gutter-md">
+          <header class="flex items-start justify-between gap-gutter-sm">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="self-start bg-light-success-container text-light-on-success-container px-gutter-sm py-gutter-xs rounded-full font-label text-label-sm" data-design-text-token="label-sm">FREE</span>
+              <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg" data-hi="कक्षा 11 गणित — समुच्चय, फलन व त्रिकोणमिति" data-en="Class 11 Maths — Sets, Functions &amp; Trigonometry">कक्षा 11 गणित — समुच्चय, फलन व त्रिकोणमिति</h3>
+            </div>
+            <span class="material-symbols-outlined text-light-primary shrink-0" aria-hidden="true">functions</span>
+          </header>
+          <p class="font-body text-body-md text-light-on-surface-variant tabular-nums" data-design-text-token="body-md" data-hi="16 अध्याय • 9 घंटे 05 मिनट • श्री अमित वर्मा" data-en="16 Chapters • 9h 05m • Mr. Amit Verma">16 अध्याय • 9 घंटे 05 मिनट • श्री अमित वर्मा</p>
+          <footer class="flex items-center justify-between gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm" data-hi="NCERT पूर्ण हल" data-en="Full NCERT Solutions">NCERT पूर्ण हल</span>
+            <a href="../live-lecture/LiveLecture.html" class="inline-flex items-center gap-gutter-xs bg-light-primary text-light-on-primary font-label text-label-lg px-gutter-lg py-gutter-sm rounded-md">
+              <span class="material-symbols-outlined" aria-hidden="true">play_arrow</span>
+              <span data-design-text-token="label-lg" data-hi="पढ़ना शुरू करें" data-en="Start Learning">पढ़ना शुरू करें</span>
+            </a>
+          </footer>
+        </article>
+
+        <!-- Class 12 Courses -->
+        <article data-class="12" data-search="भौतिक विज्ञान वैद्युत आवेश चुंबकत्व प्रकाशिकी physics" hidden data-component-id="card-action" data-component-type="card" data-component-variant="action" class="course-card bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-lg flex flex-col gap-gutter-md">
+          <header class="flex items-start justify-between gap-gutter-sm">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="self-start bg-light-success-container text-light-on-success-container px-gutter-sm py-gutter-xs rounded-full font-label text-label-sm" data-design-text-token="label-sm">FREE</span>
+              <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg" data-hi="कक्षा 12 भौतिक विज्ञान — स्थिरवैद्युतिकी व प्रकाशिकी" data-en="Class 12 Physics — Electrostatics &amp; Optics">कक्षा 12 भौतिक विज्ञान — स्थिरवैद्युतिकी व प्रकाशिकी</h3>
+            </div>
+            <span class="material-symbols-outlined text-light-primary shrink-0" aria-hidden="true">bolt</span>
+          </header>
+          <p class="font-body text-body-md text-light-on-surface-variant tabular-nums" data-design-text-token="body-md" data-hi="14 अध्याय • 10 घंटे 15 मिनट • प्रो. आर. के. शर्मा" data-en="14 Chapters • 10h 15m • Prof. R. K. Sharma">14 अध्याय • 10 घंटे 15 मिनट • प्रो. आर. के. शर्मा</p>
+          <footer class="flex items-center justify-between gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm" data-hi="पिछले 5 वर्ष के प्रश्न" data-en="5-Year PYQs Included">पिछले 5 वर्ष के प्रश्न</span>
+            <a href="../live-lecture/LiveLecture.html" class="inline-flex items-center gap-gutter-xs bg-light-primary text-light-on-primary font-label text-label-lg px-gutter-lg py-gutter-sm rounded-md">
+              <span class="material-symbols-outlined" aria-hidden="true">play_arrow</span>
+              <span data-design-text-token="label-lg" data-hi="पढ़ना शुरू करें" data-en="Start Learning">पढ़ना शुरू करें</span>
+            </a>
+          </footer>
+        </article>
+
+        <article data-class="12" data-search="गणित आव्यूह अवकलन समाकलन calculus math" hidden data-component-id="card-action" data-component-type="card" data-component-variant="action" class="course-card bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-lg flex flex-col gap-gutter-md">
+          <header class="flex items-start justify-between gap-gutter-sm">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="self-start bg-light-secondary-container text-light-on-secondary-container px-gutter-sm py-gutter-xs rounded-full font-label text-label-sm" data-design-text-token="label-sm">PRO</span>
+              <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg" data-hi="कक्षा 12 गणित — अवकलन, समाकलन व आव्यूह" data-en="Class 12 Maths — Calculus &amp; Matrices">कक्षा 12 गणित — अवकलन, समाकलन व आव्यूह</h3>
+            </div>
+            <span class="material-symbols-outlined text-light-secondary shrink-0" aria-hidden="true">functions</span>
+          </header>
+          <p class="font-body text-body-md text-light-on-surface-variant tabular-nums" data-design-text-token="body-md" data-hi="13 अध्याय • 11 घंटे 20 मिनट • श्री अमित वर्मा" data-en="13 Chapters • 11h 20m • Mr. Amit Verma">13 अध्याय • 11 घंटे 20 मिनट • श्री अमित वर्मा</p>
+          <footer class="flex items-center justify-between gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm" data-hi="बोर्ड + CUET तैयारी" data-en="Board + CUET Prep">बोर्ड + CUET तैयारी</span>
+            <a href="../payment-gateway/PaymentGateway.html" class="inline-flex items-center gap-gutter-xs bg-light-secondary-container text-light-on-secondary-container font-label text-label-lg px-gutter-lg py-gutter-sm rounded-md">
+              <span class="material-symbols-outlined" aria-hidden="true">lock_open</span>
+              <span data-design-text-token="label-lg" data-hi="Pro अनलॉक करें" data-en="Unlock Pro">Pro अनलॉक करें</span>
+            </a>
+          </footer>
+        </article>
+
+        <article data-class="12" data-search="रसायन विज्ञान कार्बनिक रसायन विलयन वैद्युत रसायन chemistry" hidden data-component-id="card-action" data-component-type="card" data-component-variant="action" class="course-card bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-lg flex flex-col gap-gutter-md">
+          <header class="flex items-start justify-between gap-gutter-sm">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="self-start bg-light-success-container text-light-on-success-container px-gutter-sm py-gutter-xs rounded-full font-label text-label-sm" data-design-text-token="label-sm">FREE</span>
+              <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg" data-hi="कक्षा 12 रसायन विज्ञान — विलयन व कार्बनिक रसायन" data-en="Class 12 Chemistry — Solutions &amp; Organic">कक्षा 12 रसायन विज्ञान — विलयन व कार्बनिक रसायन</h3>
+            </div>
+            <span class="material-symbols-outlined text-light-primary shrink-0" aria-hidden="true">biotech</span>
+          </header>
+          <p class="font-body text-body-md text-light-on-surface-variant tabular-nums" data-design-text-token="body-md" data-hi="10 अध्याय • 8 घंटे 00 मिनट • डॉ. संजय मिश्रा" data-en="10 Chapters • 8h 00m • Dr. Sanjay Mishra">10 अध्याय • 8 घंटे 00 मिनट • डॉ. संजय मिश्रा</p>
+          <footer class="flex items-center justify-between gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm" data-hi="नेम रिएक्शन शीट" data-en="Name Reactions Sheet">नेम रिएक्शन शीट</span>
+            <a href="../live-lecture/LiveLecture.html" class="inline-flex items-center gap-gutter-xs bg-light-primary text-light-on-primary font-label text-label-lg px-gutter-lg py-gutter-sm rounded-md">
+              <span class="material-symbols-outlined" aria-hidden="true">play_arrow</span>
+              <span data-design-text-token="label-lg" data-hi="पढ़ना शुरू करें" data-en="Start Learning">पढ़ना शुरू करें</span>
+            </a>
+          </footer>
+        </article>
+
+      </section>
+
+      <!-- Empty Search State -->
+      <div id="empty-state" hidden class="bg-light-surface-container-low border border-light-outline-variant rounded-xl p-gutter-xl text-center flex flex-col items-center gap-gutter-sm">
+        <span class="material-symbols-outlined text-light-on-surface-variant" style="font-size: 32px;" aria-hidden="true">search_off</span>
+        <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md" data-hi="इस खोज से जुड़ा कोई कोर्स नहीं मिला।" data-en="No courses matched your search.">इस खोज से जुड़ा कोई कोर्स नहीं मिला।</p>
+      </div>
+
+    </main>
+  </div>
+
+  <script>
+    let currentLang = 'hi';
+    let activeClass = '10';
+
+    function toggleLang() {
+      currentLang = currentLang === 'hi' ? 'en' : 'hi';
+      document.documentElement.lang = currentLang;
+      document.querySelectorAll('[data-hi][data-en]').forEach(el => {
+        el.textContent = el.getAttribute('data-' + currentLang);
+      });
+      updateHeadingAndCount();
+    }
+
+    function selectClassTab(cls, btn) {
+      activeClass = cls;
+      document.querySelectorAll('.cls-tab').forEach(tab => {
+        const active = tab === btn;
+        tab.setAttribute('aria-selected', active ? 'true' : 'false');
+        tab.classList.toggle('bg-light-primary', active);
+        tab.classList.toggle('text-light-on-primary', active);
+        tab.classList.toggle('border-light-primary', active);
+        tab.classList.toggle('bg-light-surface-container-low', !active);
+        tab.classList.toggle('text-light-on-surface', !active);
+        tab.classList.toggle('border-light-outline-variant', !active);
+      });
+      filterCourses();
+    }
+
+    function filterCourses() {
+      const q = document.getElementById('course-search').value.trim().toLowerCase();
+      let visibleCount = 0;
+      document.querySelectorAll('.course-card').forEach(card => {
+        const matchesClass = card.getAttribute('data-class') === activeClass;
+        const matchesQuery = !q || card.getAttribute('data-search').toLowerCase().includes(q) || card.textContent.toLowerCase().includes(q);
+        const show = matchesClass && matchesQuery;
+        card.hidden = !show;
+        if (show) visibleCount++;
+      });
+      document.getElementById('empty-state').hidden = visibleCount > 0;
+      updateHeadingAndCount(visibleCount);
+    }
+
+    function updateHeadingAndCount(count) {
+      const visible = typeof count === 'number'
+        ? count
+        : Array.from(document.querySelectorAll('.course-card')).filter(c => !c.hidden).length;
+      document.getElementById('class-heading').textContent = currentLang === 'hi'
+        ? `कक्षा ${activeClass} के कोर्स`
+        : `Class ${activeClass} Courses`;
+      document.getElementById('course-count').textContent = currentLang === 'hi'
+        ? `${visible} कोर्स`
+        : `${visible} Courses`;
+    }
+  </script>
+
+
+</body></html>

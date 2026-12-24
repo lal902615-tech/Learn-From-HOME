@@ -1,0 +1,261 @@
+<!DOCTYPE html><html lang="hi"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Registration — Learn From Home</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#003B1B',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#14532D',
+        'light-on-primary-container': '#87C695',
+        'light-secondary': '#904D00',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFEDD5',
+        'light-on-secondary-container': '#663500',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-success': '#14532D',
+        'light-on-success': '#FFFFFF',
+        'light-success-container': '#DCFCE7',
+        'light-on-success-container': '#00391A',
+        'light-background': '#F6FAF7',
+        'light-on-background': '#181D1B',
+        'light-surface': '#F6FAF7',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F0F5F2',
+        'light-surface-container': '#EBEFEC',
+        'light-surface-container-high': '#E5E9E6',
+        'light-on-surface': '#181D1B',
+        'light-on-surface-variant': '#404941',
+        'light-outline': '#717970',
+        'light-outline-variant': '#C0C9BE',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+      },
+      fontFamily: {
+        'headline': ['"Manrope"', 'sans-serif'],
+        'title': ['"Manrope"', 'sans-serif'],
+        'body': ['"Noto Sans Devanagari"', 'sans-serif'],
+        'label': ['"Manrope"', 'sans-serif'],
+        'mono': ['"Reddit Mono"', 'monospace'],
+      },
+      fontSize: {
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Reddit+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface antialiased">
+  <div class="min-h-[884px] flex flex-col max-w-md mx-auto bg-light-surface" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Sticky Contextual Header -->
+    <header class="sticky top-0 z-20 bg-light-surface-container-lowest border-b border-light-outline-variant px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md">
+      <div class="flex items-center gap-gutter-md">
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Go back" class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container-low text-light-on-surface border border-light-outline-variant transition-colors duration-state-change ease-state-change hover:bg-light-surface-container">
+          <span class="material-symbols-outlined">arrow_back</span>
+        </button>
+        <div class="flex flex-col">
+          <h1 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg" data-hi="छात्र पंजीकरण" data-en="Student Registration">छात्र पंजीकरण</h1>
+          <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm" data-hi="Learn From Home • स्मार्ट लर्निंग" data-en="Learn From Home • Smart Learning">Learn From Home • स्मार्ट लर्निंग</span>
+        </div>
+      </div>
+      <button type="button" onclick="toggleLang()" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low border border-light-outline-variant font-label text-label-sm text-light-primary transition-colors duration-state-change ease-state-change hover:bg-light-surface-container">
+        <span class="material-symbols-outlined" aria-hidden="true">translate</span>
+        <span id="lang-label" data-design-text-token="label-sm">HI / EN</span>
+      </button>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 p-gutter-lg flex flex-col gap-gutter-lg">
+
+      <!-- Welcome Banner -->
+      <section class="bg-light-primary text-light-on-primary rounded-xl p-gutter-lg flex items-center justify-between gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="inline-flex items-center gap-gutter-xs self-start bg-light-primary-container text-light-on-primary-container px-gutter-sm py-gutter-xs rounded-full font-label text-label-sm" data-design-text-token="label-sm" data-hi="मुफ़्त छात्र खाता" data-en="Free Student Account">मुफ़्त छात्र खाता</span>
+          <h2 class="font-headline text-headline-md text-light-on-primary text-balance" data-design-text-token="headline-md" data-hi="अपना लर्निंग अकाउंट बनाएं" data-en="Create your learning account">अपना लर्निंग अकाउंट बनाएं</h2>
+          <p class="font-body text-body-md text-light-on-primary-container text-pretty" data-design-text-token="body-md" data-hi="लाइव क्लास, MCQ टेस्ट और AI समाधान तुरंत शुरू करें।" data-en="Start live classes, MCQ tests, and AI doubt solving right away.">लाइव क्लास, MCQ टेस्ट और AI समाधान तुरंत शुरू करें।</p>
+        </div>
+        <span class="material-symbols-outlined shrink-0 text-light-on-primary-container" style="font-size: 36px;" aria-hidden="true">school</span>
+      </section>
+
+      <!-- Registration Form Card -->
+      <form id="reg-form" onsubmit="handleRegister(event)" class="flex flex-col gap-gutter-lg">
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-lg flex flex-col gap-gutter-lg">
+          <!-- Full Name -->
+          <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs w-full">
+            <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg" data-hi="छात्र का पूरा नाम *" data-en="Student Full Name *">छात्र का पूरा नाम *</span>
+            <input id="student-name" type="text" required placeholder="उदा. आरव शर्मा / Aarav Sharma" aria-describedby="name-hint" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            <span id="name-hint" class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md" data-hi="यह नाम आपके टेस्ट स्कोरकार्ड पर दिखेगा" data-en="Displayed on your test scorecard">यह नाम आपके टेस्ट स्कोरकार्ड पर दिखेगा</span>
+          </label>
+
+          <!-- Mobile Number -->
+          <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-gutter-xs w-full">
+            <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg" data-hi="मोबाइल नंबर *" data-en="Mobile Number *">मोबाइल नंबर *</span>
+            <span class="relative flex items-center">
+              <span class="material-symbols-outlined absolute left-3 text-light-on-surface-variant" aria-hidden="true">call</span>
+              <input id="student-phone" type="tel" required pattern="[0-9]{10}" maxlength="10" inputmode="numeric" placeholder="9876543210" aria-describedby="phone-hint" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest pl-10 pr-gutter-md py-gutter-sm font-mono text-mono-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            </span>
+            <span id="phone-hint" class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md" data-hi="10 अंकों का मोबाइल नंबर (लॉगिन और क्लास अलर्ट के लिए)" data-en="10-digit mobile number for login and class alerts">10 अंकों का मोबाइल नंबर (लॉगिन और क्लास अलर्ट के लिए)</span>
+          </label>
+
+          <!-- Class Selection -->
+          <div class="flex flex-col gap-gutter-sm">
+            <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg" data-hi="कक्षा चुनें *" data-en="Select Class *">कक्षा चुनें *</span>
+            <div class="grid grid-cols-3 gap-gutter-sm" id="class-grid">
+              <button type="button" onclick="selectClass(this, &#39;Class 8&#39;)" class="class-chip rounded-md border border-light-outline-variant bg-light-surface-container-low px-gutter-md py-gutter-sm font-label text-label-lg text-light-on-surface transition-colors duration-state-change ease-state-change" data-hi="कक्षा 8" data-en="Class 8">कक्षा 8</button>
+              <button type="button" onclick="selectClass(this, &#39;Class 9&#39;)" class="class-chip rounded-md border border-light-outline-variant bg-light-surface-container-low px-gutter-md py-gutter-sm font-label text-label-lg text-light-on-surface transition-colors duration-state-change ease-state-change" data-hi="कक्षा 9" data-en="Class 9">कक्षा 9</button>
+              <button type="button" onclick="selectClass(this, &#39;Class 10&#39;)" class="class-chip rounded-md border border-light-primary bg-light-primary px-gutter-md py-gutter-sm font-label text-label-lg text-light-on-primary transition-colors duration-state-change ease-state-change" data-hi="कक्षा 10" data-en="Class 10">कक्षा 10</button>
+              <button type="button" onclick="selectClass(this, &#39;Class 11&#39;)" class="class-chip rounded-md border border-light-outline-variant bg-light-surface-container-low px-gutter-md py-gutter-sm font-label text-label-lg text-light-on-surface transition-colors duration-state-change ease-state-change" data-hi="कक्षा 11" data-en="Class 11">कक्षा 11</button>
+              <button type="button" onclick="selectClass(this, &#39;Class 12&#39;)" class="class-chip rounded-md border border-light-outline-variant bg-light-surface-container-low px-gutter-md py-gutter-sm font-label text-label-lg text-light-on-surface transition-colors duration-state-change ease-state-change" data-hi="कक्षा 12" data-en="Class 12">कक्षा 12</button>
+            </div>
+          </div>
+
+          <!-- Board / Medium -->
+          <label class="flex flex-col gap-gutter-xs w-full">
+            <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg" data-hi="बोर्ड और माध्यम" data-en="Board &amp; Medium">बोर्ड और माध्यम</span>
+            <select id="student-board" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-sm font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              <option value="up-hi">UP Board / NCERT (हिंदी माध्यम)</option>
+              <option value="cbse-en">CBSE / NCERT (English Medium)</option>
+              <option value="bihar-hi">Bihar Board (हिंदी माध्यम)</option>
+              <option value="mp-hi">MP / RBSE Board (हिंदी माध्यम)</option>
+            </select>
+          </label>
+
+          <!-- 4-Digit PIN -->
+          <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="password" class="flex flex-col gap-gutter-xs w-full">
+            <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg" data-hi="4-अंकीय पिन बनाएं *" data-en="Create 4-Digit PIN *">4-अंकीय पिन बनाएं *</span>
+            <span class="relative flex items-center">
+              <span class="material-symbols-outlined absolute left-3 text-light-on-surface-variant" aria-hidden="true">lock</span>
+              <input id="student-pin" type="password" required pattern="[0-9]{4}" maxlength="4" inputmode="numeric" placeholder="••••" class="w-full rounded-md border border-light-outline-variant bg-light-surface-container-lowest pl-10 pr-gutter-md py-gutter-sm font-mono text-mono-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            </span>
+          </label>
+        </article>
+
+        <!-- Submit Button -->
+        <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="submit" class="w-full inline-flex items-center justify-center gap-gutter-sm bg-light-primary text-light-on-primary font-label text-label-lg px-gutter-xl py-gutter-md rounded-md transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+          <span class="material-symbols-outlined" aria-hidden="true">person_add</span>
+          <span data-design-text-token="label-lg" data-hi="पंजीकरण पूरा करें" data-en="Complete Registration">पंजीकरण पूरा करें</span>
+        </button>
+      </form>
+
+      <!-- Registration Success State -->
+      <article id="reg-success" hidden data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-success-container border border-light-outline-variant rounded-xl p-gutter-lg flex flex-col gap-gutter-md">
+        <header class="flex items-center gap-gutter-md">
+          <span class="material-symbols-outlined text-light-on-success-container" style="font-size: 32px;" aria-hidden="true">check_circle</span>
+          <div class="flex flex-col">
+            <h3 class="font-title text-title-lg text-light-on-success-container" data-design-text-token="title-lg" data-hi="पंजीकरण सफल रहा!" data-en="Registration Successful!">पंजीकरण सफल रहा!</h3>
+            <p class="font-mono text-mono-md text-light-on-success-container" data-design-text-token="mono-md">ID: LFH-2026-1042</p>
+          </div>
+        </header>
+        <p id="reg-summary" class="font-body text-body-md text-light-on-success-container" data-design-text-token="body-md"></p>
+        <footer class="flex items-center justify-end gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant">
+          <button type="button" onclick="resetReg()" class="inline-flex items-center justify-center bg-light-primary text-light-on-primary font-label text-label-lg px-gutter-lg py-gutter-sm rounded-md">
+            <span data-design-text-token="label-lg" data-hi="नया छात्र जोड़ें" data-en="Register Another">नया छात्र जोड़ें</span>
+          </button>
+        </footer>
+      </article>
+
+      <!-- Existing Account Link -->
+      <p class="text-center font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md" data-hi="पहले से खाता है? खाता और सदस्यता सेक्शन से पिन द्वारा लॉगिन करें।" data-en="Already registered? Sign in with your PIN from the Account section.">
+        पहले से खाता है? खाता और सदस्यता सेक्शन से पिन द्वारा लॉगिन करें।
+      </p>
+    </main>
+  </div>
+
+  <script>
+    let currentLang = 'hi';
+    let selectedClass = 'Class 10';
+
+    function toggleLang() {
+      currentLang = currentLang === 'hi' ? 'en' : 'hi';
+      document.documentElement.lang = currentLang;
+      document.querySelectorAll('[data-hi][data-en]').forEach(el => {
+        el.textContent = el.getAttribute('data-' + currentLang);
+      });
+    }
+
+    function selectClass(btn, cls) {
+      selectedClass = cls;
+      document.querySelectorAll('.class-chip').forEach(c => {
+        const active = c === btn;
+        c.classList.toggle('bg-light-primary', active);
+        c.classList.toggle('text-light-on-primary', active);
+        c.classList.toggle('border-light-primary', active);
+        c.classList.toggle('bg-light-surface-container-low', !active);
+        c.classList.toggle('text-light-on-surface', !active);
+        c.classList.toggle('border-light-outline-variant', !active);
+      });
+    }
+
+    function handleRegister(e) {
+      e.preventDefault();
+      const name = document.getElementById('student-name').value.trim();
+      const phone = document.getElementById('student-phone').value.trim();
+      document.getElementById('reg-form').hidden = true;
+      document.getElementById('reg-success').hidden = false;
+      document.getElementById('reg-summary').textContent = currentLang === 'hi'
+        ? `${name} (${selectedClass}) का खाता मोबाइल नंबर ${phone} से जुड़ गया है। अब आप सभी लाइव क्लास और MCQ टेस्ट खोल सकते हैं।`
+        : `${name} (${selectedClass}) is now registered with mobile ${phone}. You can now access live classes and MCQ tests.`;
+    }
+
+    function resetReg() {
+      document.getElementById('reg-form').reset();
+      document.getElementById('reg-form').hidden = false;
+      document.getElementById('reg-success').hidden = true;
+    }
+  </script>
+
+
+</body></html>
